@@ -8,7 +8,6 @@
     GET  
  **请求参数**  
      
-    token:用户凭据
     page:页码
     size:大小
     
