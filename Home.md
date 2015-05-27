@@ -15,5 +15,19 @@ Welcome to the FengHuang wiki!
 * [我的预约列表](user/appoints)
 * [个人预约详情](user/appoint)
 
+### 产品接口
+* [套餐列表](packages)
+* [套餐详情](package)
+* [装修案例列表](cases)
+* [案例详情](case)
+* [抢购套餐](scrable)
+* [获取套餐订单详情](packageDetail)
+* [完善套餐订单内容](addDetail)
+* [确认订单](confirm)
+
+### 订单接口
+* [我的订单列表](orders)
+* [我的订单详情](order)
+
 ### 字典接口
 * [字典列表](dics)
