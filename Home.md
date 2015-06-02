@@ -3,12 +3,16 @@ Welcome to the FengHuang wiki!
 
 ### 用户相关接口
 
-* [获取短信验证码](message)
 * [新用户注册](regist)
 * [用户登录](login)
 * [获取我的收藏列表](mycollects)
 * [获取我的评论列表](mycomments)
 * [获取我的留言列表](mymessages)
+
+### 验证码接口
+
+* [获取短信验证码](message)
+* [获取图形验证码](captcha)
 
 ### 预约接口
 * [预约](appoint)
