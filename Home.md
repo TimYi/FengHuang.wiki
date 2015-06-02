@@ -34,3 +34,6 @@ Welcome to the FengHuang wiki!
 
 ### 字典接口
 * [字典列表](dics)
+
+### 后台管理接口
+* [后台管理接口基本说明](admin/overview)
