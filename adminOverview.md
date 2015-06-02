@@ -13,10 +13,12 @@
     目前后台访问需要ADMIN权限，配置了一个用户，私下沟通。
 
  **登录方式** 
+    
     可以采用token方式登录，调用已经公布的登录接口，每次登陆附带token
     也可以采用session方式登录
     /admin/login?username=v1&password=v2                  method=POST
     需要客户端启用cookie保持session状态
 
  **详细字段** 
+    
     具体的资源字段，后面详细补充。
