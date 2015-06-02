@@ -37,3 +37,11 @@ Welcome to the FengHuang wiki!
 
 ### 后台管理接口
 * [后台管理接口基本说明](adminOverview)
+* [用户资源](adminUser)
+* [品牌资源](adminBrand)
+* [品牌类型资源](adminBrandType)
+* [栏目资源](adminMenu)
+* [套餐资源](adminPackage)
+* [案例资源](adminCase)
+* [角色资源](adminRole)
+* [优惠券定义资源](adminCouponsDef)
