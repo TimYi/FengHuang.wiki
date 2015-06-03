@@ -22,5 +22,6 @@
     预约：admin/appoint
     套餐：admin/package
     案例：admin/case
+    文章：admin/artical
     上面写的url即为动态查询url，除了动态查询参数，还有page,size这两个分页参数。
     注意：admin开头的请求需要管理员权限。
