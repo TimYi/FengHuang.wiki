@@ -52,5 +52,6 @@ Welcome to the FengHuang wiki!
 * [栏目资源](adminMenu)
 * [套餐资源](adminPackage)
 * [案例资源](adminCase)
+* [文章资源](adminArtical)
 * [角色资源](adminRole)
 * [优惠券定义资源](adminCouponsDef)
