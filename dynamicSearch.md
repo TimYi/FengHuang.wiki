@@ -15,7 +15,9 @@
     value为排序方式，有两种，大小写不敏感
     asc，desc
     例子：按照品牌id降序排序：sort_brand.id=desc
+
  **部署现状**
+
     没有必要为所有资源都部署动态查询接口，暂时部署了一下三种资源的动态查询接口：
     预约：admin/appoint
     套餐：admin/package
