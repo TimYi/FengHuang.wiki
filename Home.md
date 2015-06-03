@@ -41,6 +41,7 @@ Welcome to the FengHuang wiki!
 
 ### 后台管理接口
 * [后台管理接口基本说明](adminOverview)
+* [动态查询接口说明](dynamicSearch)
 * [用户资源](adminUser)
 * [品牌资源](adminBrand)
 * [品牌类型资源](adminBrandType)
