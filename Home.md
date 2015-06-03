@@ -29,6 +29,10 @@ Welcome to the FengHuang wiki!
 * [完善套餐订单内容](addDetail)
 * [确认订单](confirm)
 
+### 文章接口
+* [文章列表](articals)
+* [文章详情](artical)
+
 ### 订单接口
 * [我的订单列表](orders)
 * [我的订单详情](order)
