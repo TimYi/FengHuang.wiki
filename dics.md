@@ -8,10 +8,15 @@
     GET  
  **请求参数**  
      
-    type:路径参数，字典类别，appoint：预约类别，column：栏目类别，
-    house：房屋类别（新房，旧房），decorate：装修类别（旧房到精装，毛坯到精装），
-    response：责任类别（半包、全包），category：类型（客厅、全部、厨房），
-    style：风格（美式，欧式），apartment：户型（三居室）
+    type:路径参数，字典类别，
+    appoint：预约类别，
+    column：栏目类别，
+    house：房屋类别（新房，旧房），
+    decorate：装修类别（旧房到精装，毛坯到精装），
+    response：责任类别（半包、全包），
+    category：类型（客厅、全部、厨房），
+    style：风格（美式，欧式），
+    apartment：户型（三居室）
     
  **返回示例**  
 
