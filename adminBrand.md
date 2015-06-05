@@ -22,6 +22,7 @@
     superBrandId:上级品牌id
 
  **返回示例** 
+
     {
     "result": {
         "totalCount": 1,
