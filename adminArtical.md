@@ -28,28 +28,7 @@
     }
     thumbnails:缩略图
     pics：轮播图
-    hits:点击数
-    
-@JsonIgnore
-	private String menuid;
-	private String title;
-	private String source;
-	private String sourceLink;
-	private String author;
-	private String keywords;
-	private String description;
-	private String content;
-	@JsonIgnore
-	private MultipartFile mainPicFile;
-	private MediaContentDto mainPic;
-	@JsonIgnore
-	private MultipartFile thumbnailsFile;
-	private MediaContentDto thumbnails;
-	private int hits;
-	@JsonIgnore
-	private MultipartFile[] picFiles;
-	private Set<MediaContentDto> pics;
-        
+    hits:点击数        
 
  **传参字段** 
 
