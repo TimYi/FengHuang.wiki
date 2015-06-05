@@ -9,6 +9,22 @@
  **请求参数**  
      
     id:文章id
+
+ **返回参数**  
+     
+    id:id
+    menu:所属栏目
+    title:标题
+    source:来源
+    sourceLink:来源链接
+    author:作者名称
+    kewwords:关键词
+    description:摘要
+    content:内容
+    mainPic:主图
+    thumbnails:缩略图
+    pics:轮播图
+    hits:点击数
     
  **返回示例**  
 
