@@ -23,3 +23,24 @@
     name
     description
     userids:用户id，将全部该角色的用户id传过来
+
+ **返回示例**
+
+    {
+    "result": {
+        "totalCount": 1,
+        "totalPages": 1,
+        "page": 0,
+        "size": 8,
+        "result": [
+            {
+                "id": "404040e64db23a0f014db23bdb9f0001",
+                "name": "ADMIN",
+                "description": null,
+                "authorities": null,
+                "users": null
+            }
+        ]
+    },
+    "status": "OK"
+    }
