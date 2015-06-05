@@ -9,6 +9,37 @@
  **请求参数**  
      
     id：路径参数，套餐id
+
+**返回参数**  
+     
+    id:id
+    menuid:所属栏目id
+    munu:栏目名称
+    brandid:品牌id
+    brand:品牌名称
+    title:标题
+    marketPrice:吊牌价（元/平米）
+    salePrice:销售价（元/平米）
+    housenum:剩余库存
+    houswarn:是否开启提醒
+    warnnum:提醒库存下线
+    description:摘要
+    content:富文本区域
+    mainPic:主图
+    thumbnails:缩略图
+    pics:轮播图
+    houseType:房屋类别，详见字典列表——house
+    decorateType：装修类别，详见字典列表——decorate
+    responseType：负责类别，详见字典列表——response
+    workingDays：预计工期
+    keywords：关键词
+    details：装修细节，是一个数组 [
+         ordernum: 序号,
+         position: 装修位置,
+         meterial: 用材,
+         count: 数量,
+         description: 描述
+    ]
     
  **返回示例**  
 
