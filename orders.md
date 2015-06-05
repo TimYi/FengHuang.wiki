@@ -11,6 +11,7 @@
     token:用户凭据
     page:页码
     size:大小
+    status：订单状态，UNCONFIRM 未确认，PROCESSING 进行中，CANCEL 已取消，COMPLETE 已完成
     
  **返回示例**  
 
