@@ -33,6 +33,10 @@ Welcome to the FengHuang wiki!
 * [文章列表](articals)
 * [文章详情](artical)
 
+### 地区接口
+* [按区域等级获取所有区域](areaByLevel)
+* [按上级所选区域id获取下级区域列表](areaByUpper)
+
 ### 订单接口
 * [我的订单列表](orders)
 * [我的订单详情](order)
