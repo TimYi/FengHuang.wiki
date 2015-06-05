@@ -9,7 +9,45 @@
     公共字段是显示和保存都有的字段。
 
  **显示字段**  
-
+    id:id
+    username:用户注册名称
+    verified:boolean 用户是否注册
+    cnname：中文名称
+    ename：英文名称
+    avatar：用户头像 {
+         id:头像图片id
+         url：图片地址
+    }
+    sex:性别枚举，MAIL FEMAIL MIDDLE
+    birthDay:出生日期
+    astro:十二星座枚举，
+    bloodType:血型枚举
+    trade:职业
+    liveProv:居住省份
+    liveCity:城市
+    homeCountry:国家
+    cardType:证件类型枚举 
+    cardNum:卡号
+    intro:个人说明
+    email:邮箱
+    qqnum:qq号码
+    mobile:手机号码
+    telephone:电话号码
+    addressProv:省份地址
+    addressCity:城市地
+    addressCountry:国家地址
+    address：详细地址
+    zipcode:邮编
+    expVal:经验值
+    integra：积分
+    regTime：注册时间
+    regIp：注册ip
+    loginTime：登录时间
+    loginip：登录ip
+    qqid：qqid
+    weiboid：weiboid
+    weixinid：weixinid
         
 
  **传参字段**    
+    没有特殊字段
