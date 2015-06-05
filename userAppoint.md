@@ -10,6 +10,16 @@
      
     token:用户凭据
     id:路径参数，预约id
+
+ **返回参数**  
+     
+    id:id
+    type:预约类型，详见字典列表——appoint
+    address:地址
+    mobile:手机号码
+    appointTime:预约时间，格式：yyyy-MM-dd
+    area:用户在系统中选择的地区
+    address:用户输入的详细地址
     
  **返回示例**  
 
@@ -18,10 +28,10 @@
         "id": "8aac48364db80286014dbd56f3960001",
         "type": {
             "id": "404040e64d8f6dc0014d8f6dd8fa0014",
-            "name": "新房到精装",
+            "name": "验房",
             "attr": null,
             "attr2": null,
-            "type": "decorate"
+            "type": "appoint"
         },
         "address": null,
         "mobile": null,
