@@ -45,6 +45,9 @@ Welcome to the FengHuang wiki!
 * [某个资源评论列表](comments)
 * [发表评论](comment)
 
+### 收藏接口
+* [收藏某种资源](collect)
+
 ### 优惠券接口
 * [我的优惠券列表](coupons)
 
