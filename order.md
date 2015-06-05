@@ -10,6 +10,19 @@
      
     token:用户凭据
     id：订单id，
+
+ **返回参数**  
+     
+    id:id
+    price:售出的实际价格
+    status:处理状态
+    count:数量
+    name:商品名称
+    type:订单的商品类型
+    mainPic:主图
+    shopid:店铺id
+    shop:店铺名称
+    good:具体的商品信息，目前这个就是购买的套餐的信息
     
  **返回示例**  
     返回订单和订单中商品的信息
