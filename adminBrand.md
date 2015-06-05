@@ -9,6 +9,7 @@
     传参字段大部分和显示字段一致，所以只标出特殊字段。
 
  **显示字段**  
+
     id:id
     name:品牌名称
     brandType:品牌类型名称
@@ -17,6 +18,7 @@
         
 
  **传参字段**  
+
     name：品牌名称
     brandTypeId:品牌类型id
     superBrandId:上级品牌id
