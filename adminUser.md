@@ -6,7 +6,6 @@
  
     字段分为显示和保存两部分。
     保存字段会有一些关联实体的id，显示字段会把一些关联实体的内容扁平化显示。
-    公共字段是显示和保存都有的字段。
 
  **显示字段**  
 
@@ -53,3 +52,24 @@
  **传参字段**    
 
     没有特殊字段
+
+ **返回示例**
+    {
+    "result": {
+        "id": "404040e64d89ca84014d89cb492d0000",
+        "username": "18612444098",
+        "roles": [],
+        "verified": true,
+        "salt": null,
+        "authorities": null,
+        "question": null,
+        "answer": null,
+        "cnname": null,
+        "ename": null,
+        "avatar": null,
+        "sex": null,
+        "birthDay": null,
+        "astro": null
+    },
+    "status": "OK"
+    }
