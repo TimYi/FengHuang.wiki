@@ -1,6 +1,8 @@
 Welcome to the FengHuang wiki!
 ### 接口说明
 
+* [基本数据格式](dataModel)
+
 ### 用户相关接口
 
 * [新用户注册](regist)
