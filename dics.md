@@ -19,6 +19,9 @@
     category：类型（客厅、全部、厨房），
     style：风格（美式，欧式），
     apartment：户型（三居室）
+    sex:性别
+    blood:血型
+    constellation:星座
     
  **返回示例**  
 
