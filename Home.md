@@ -23,7 +23,7 @@ Welcome to the FengHuang wiki!
 
 * [新用户注册【公用】](regist)
 * [用户登录【公用】](login)
-* [修改密码【公用】](changePassword)
+* [修改密码【公用】【新增】](changePassword)
 
 ## 前端接口
 
