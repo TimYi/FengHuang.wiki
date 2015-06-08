@@ -3,7 +3,24 @@ Welcome to the FengHuang wiki!
 
 * [基本数据格式](dataModel)
 
-# 用户相关接口
+## 公共接口
+
+### 验证码接口
+
+* [获取短信验证码](message)
+* [获取图形验证码](captcha)
+* [用户登录](login)
+
+### 地区接口
+* [按区域等级获取所有区域【公用】](areaByLevel)
+* [按上级所选区域id获取下级区域列表【公用】](areaByUpper)
+
+### 字典接口
+* [字典列表](dics)
+
+## 前端接口
+
+### 用户相关接口
 
 * [新用户注册](regist)
 * [用户登录](login)
@@ -11,17 +28,12 @@ Welcome to the FengHuang wiki!
 * [获取我的评论列表](mycomments)
 * [获取我的留言列表](mymessages)
 
-# 验证码接口
-
-* [获取短信验证码](message)
-* [获取图形验证码](captcha)
-
-# 预约接口
+### 预约接口
 * [预约](appoint)
 * [我的预约列表](userAppoints)
 * [个人预约详情](userAppoint)
 
-# 产品接口
+### 产品接口
 * [套餐列表](packages)
 * [套餐详情](package)
 * [装修案例列表](cases)
@@ -31,30 +43,23 @@ Welcome to the FengHuang wiki!
 * [完善套餐订单内容](addDetail)
 * [确认订单](confirm)
 
-# 文章接口
+### 文章接口
 * [文章列表](articals)
 * [文章详情](artical)
 
-# 地区接口
-* [按区域等级获取所有区域【公用】](areaByLevel)
-* [按上级所选区域id获取下级区域列表【公用】](areaByUpper)
-
-# 订单接口
+### 订单接口
 * [我的订单列表](orders)
 * [我的订单详情](order)
 
-# 评论接口
+### 评论接口
 * [某个资源评论列表](comments)
 * [发表评论](comment)
 
-# 收藏接口
+### 收藏接口
 * [收藏某种资源](collect)
 
-# 优惠券接口
+### 优惠券接口
 * [我的优惠券列表](coupons)
-
-# 字典接口
-* [字典列表](dics)
 
 # 后台管理接口
 * [后台管理接口基本说明](adminOverview)
