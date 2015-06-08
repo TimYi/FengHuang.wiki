@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://101.200.229.135:8080/api/profile
+    http://101.200.229.135:8080/api/user/profile
     
  **请求方式**  
     
