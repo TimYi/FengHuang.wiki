@@ -7,16 +7,16 @@ Welcome to the FengHuang wiki!
 
 ### 验证码接口
 
-* [获取短信验证码](message)
-* [获取图形验证码](captcha)
-* [用户登录](login)
+* [获取短信验证码【公用】](message)
+* [获取图形验证码【公用】](captcha)
+* [用户登录【公用】](login)
 
 ### 地区接口
 * [按区域等级获取所有区域【公用】](areaByLevel)
 * [按上级所选区域id获取下级区域列表【公用】](areaByUpper)
 
 ### 字典接口
-* [字典列表](dics)
+* [字典列表【公用】](dics)
 
 ## 前端接口
 
