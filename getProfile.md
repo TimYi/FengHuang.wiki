@@ -12,6 +12,7 @@
 
  **返回参数**  
 
+    user:用户信息{
     username:用户名
     verified:是否通过认证
     cnname:中文名（昵称）
@@ -48,39 +49,61 @@
     loginip:登录ip,
     weiboid:微博id
     infoComplete:用户信息是否完整
+    }
+    group:用户组信息{
+         id: 用户组id,
+         name: 用户组名称,
+         minExp: 最低经验值,
+         maxExp: 最高经验值,
+         stars: 显示星数,
+         color: 字典类型 { 
+             id
+             name
+         }
+    }
     
  **返回示例**  
 
     {
     "result": {
-        "id": "404040e64d89ca84014d89cb492d0000",
-        "username": "18612444098",
-        "verified": false,
-        "cnname": null,
-        "realName": null,
-        "ename": null,
-        "sex": null,
-        "mobile": null,
-        "intro": null,
-        "email": null,
-        "qqnum": null,
-        "qqid": null,
-        "weixinnum": null,
-        "weixinid": null,
-        "birthDay": null,
-        "bloodType": null,
-        "constellation": null,
-        "avatar": null,
-        "trade": null,
-        "address": null,
-        "expVal": null,
-        "integra": null,
-        "regTime": null,
-        "regIp": null,
-        "loginTime": null,
-        "loginip": null,
-        "weiboid": null,
-        "infoComplete": false
+        "group": {
+            "id": "404040e64dd6fa3b014dd6fbeed00000",
+            "name": "测试组",
+            "minExp": 0,
+            "maxExp": 10000,
+            "stars": 5,
+            "color": null
+        },
+        "user": {
+            "id": "404040e64d89ca84014d89cb492d0000",
+            "username": "18612444099",
+            "verified": true,
+            "cnname": null,
+            "realName": null,
+            "ename": null,
+            "sex": null,
+            "mobile": null,
+            "intro": null,
+            "email": null,
+            "qqnum": null,
+            "qqid": null,
+            "weixinnum": null,
+            "weixinid": null,
+            "birthDay": null,
+            "bloodType": null,
+            "constellation": null,
+            "avatar": null,
+            "trade": null,
+            "address": null,
+            "expVal": 0,
+            "integra": 0,
+            "regTime": null,
+            "regIp": null,
+            "loginTime": "2015-06-09 14:41:57",
+            "loginip": "0:0:0:0:0:0:0:1",
+            "weiboid": null,
+            "infoComplete": false
+        }
     },
     "status": "OK"
     }
