@@ -50,7 +50,8 @@
  **传参字段**    
 
     id:id
-    username:用户名
+    username:用户名【注：只能用于添加】
+    password:密码【注：只能用于添加】
     cnname:中文名（昵称）
     realName:真实姓名
     ename:英文名
