@@ -22,6 +22,7 @@
     sex:性别
     blood:血型
     constellation:星座
+    color:颜色
     
  **返回示例**  
 
