@@ -90,4 +90,5 @@ Welcome to the FengHuang wiki!
 
 ### 用户登录授权模型
 
-* [权限设置](model_auto)
+* [权限设置](model_auth)
+* [用户分类](model_user)
