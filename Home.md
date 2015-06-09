@@ -83,7 +83,7 @@ Welcome to the FengHuang wiki!
 * [优惠券定义资源](adminCouponsDef)
 * [评论资源](adminComment)
 * [评论列表资源](adminCommentItem)
-* [留言管理](adminMessage)
+* [留言管理【新增】](adminMessage)
 
 # 实体定义
 
