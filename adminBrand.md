@@ -18,6 +18,7 @@
 
  **传参字段**  
 
+    id:id
     name：品牌名称
     brandTypeId:品牌类型id
     superBrandId:上级品牌id
