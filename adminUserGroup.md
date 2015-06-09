@@ -11,7 +11,8 @@
 
     id:id
     name:分组名称
-    expVal:经验值
+    minExp:最小经验值
+    maxExp:最大经验值
     stars:星数
     color:字典类 {
         id
@@ -23,7 +24,8 @@
 
     id:id
     name:分组名称
-    expVal:经验值
+    minExp:最小经验值
+    maxExp:最大经验值
     stars:星数
     colorid:字典类id，详见字典列表——color
 
