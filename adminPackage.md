@@ -9,10 +9,15 @@
 
  **显示字段**  
 
-    menuid:栏目id
-    menu:栏目名称
-    brandid:品牌id
-    brand:品牌名称
+    menu:栏目 {
+        id
+        name
+        description
+    }
+    brand:品牌{
+        id
+        name
+    }
     title:标题
     marketPrice:市场价格
     salePrice:实际售价
@@ -80,15 +85,20 @@
     "result": {
         "totalCount": 1,
         "totalPages": 1,
-        "page": 0,
+        "page": 1,
         "size": 8,
         "result": [
             {
                 "id": "404040e64d8fa9d4014d8fa9e2e10001",
-                "menuid": "404040e64d8f7405014d8f740fb40000",
-                "menu": "test",
-                "brandid": "404040e64d8f7710014d8f771afb0000",
-                "brand": "test",
+                "menu": {
+                    "id": "404040e64d8f7405014d8f740fb40000",
+                    "name": "test",
+                    "description": null
+                },
+                "brand": {
+                    "id": "404040e64d8f7710014d8f771afb0000",
+                    "name": "test"
+                },
                 "title": null,
                 "marketPrice": 12,
                 "salePrice": 10,
