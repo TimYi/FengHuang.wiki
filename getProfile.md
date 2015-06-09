@@ -47,6 +47,7 @@
     loginTime:登录时间,
     loginip:登录ip,
     weiboid:微博id
+    infoComplete:用户信息是否完整
     
  **返回示例**  
 
@@ -78,7 +79,8 @@
         "regIp": null,
         "loginTime": null,
         "loginip": null,
-        "weiboid": null
+        "weiboid": null,
+        "infoComplete": false
     },
     "status": "OK"
     }
