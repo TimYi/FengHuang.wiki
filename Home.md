@@ -34,7 +34,7 @@ Welcome to the FengHuang wiki!
 * [修改个人信息【新增】](editProfile)
 * [获取我的收藏列表](mycollects)
 * [获取我的评论列表](mycomments)
-* [获取我的留言列表](mymessages)
+* [获取我的留言列表【修改】](mymessages)
 
 ### 预约接口
 * [预约](appoint)
@@ -83,6 +83,7 @@ Welcome to the FengHuang wiki!
 * [优惠券定义资源](adminCouponsDef)
 * [评论资源](adminComment)
 * [评论列表资源](adminCommentItem)
+* [留言管理](adminMessage)
 
 # 实体定义
 
