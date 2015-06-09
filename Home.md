@@ -85,3 +85,9 @@ Welcome to the FengHuang wiki!
 * [评论列表资源](adminCommentItem)
 
 # 实体定义
+
+# 业务模型
+
+### 用户登录授权模型
+
+* [权限设置](model_auto)
