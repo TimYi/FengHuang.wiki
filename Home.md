@@ -85,6 +85,7 @@ Welcome to the FengHuang wiki!
 * [评论管理](adminCommentItem)
 * [留言管理【新增】](adminMessage)
 * [分组管理【新增】](adminUserGroup)
+* [工人管理【新增】](adminWorker)
 
 # 实体定义
 
