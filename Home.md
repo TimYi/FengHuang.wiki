@@ -97,4 +97,5 @@ Welcome to the FengHuang wiki!
 * [用户分类](model_user)
 * [会员分组](model_user_group)
 * [订单管理【草稿】](model_order)
-* [套餐抢购【草稿】](model_package)
+* [套餐抢购【草稿】](model_package_scramble)
+* [套餐定义【草稿】](model_package)
