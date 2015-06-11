@@ -13,6 +13,10 @@
     totalNumber:总库存
     remainNumber:剩余库存
     decorateType:装修类别，暂时没有列表查询的需要，因此改用string字段
+    mainPic:套餐主图 {
+        id:id
+        url:图片地址
+    }
 
     scrambleStartTime:抢购开始时间（如果为空，表示还没有确定下一次抢购计划）
     scrambleEndTime:抢购截止时间（如果为空，表示抢完才结束）
