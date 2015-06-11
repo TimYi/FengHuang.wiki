@@ -19,6 +19,8 @@
     content:消息内容
     user:用户信息
     readed:是否已读
+    createTime:创建时间
+    sender:系统管理员，暂时是写死的，因为没有其它需求
     
  **返回示例**  
 
