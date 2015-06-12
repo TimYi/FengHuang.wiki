@@ -76,7 +76,7 @@ Welcome to the FengHuang wiki!
 
 ### 留言接口
 * [获取我的留言列表](mymessages)
-* [查看我的留言列表](mymessage)
+* [查看我的留言](mymessage)
 
 ### 产品接口
 * [套餐列表](packages)
