@@ -32,48 +32,66 @@
  **返回示例**  
 
     {
-    "result": {
-        "totalCount": 1,
-        "totalPages": 1,
-        "page": 1,
-        "size": 8,
-        "result": [
-            {
-                "id": "404040e64dd668df014dd669007f0000",
-                "content": "您有一条消息",
-                "user": {
-                    "id": "404040e64d89ca84014d89cb492d0000",
-                    "username": "18612444098",
-                    "verified": false,
-                    "cnname": null,
-                    "realName": null,
-                    "ename": null,
-                    "sex": null,
-                    "mobile": null,
-                    "intro": null,
-                    "email": null,
-                    "qqnum": null,
-                    "qqid": null,
-                    "weixinnum": null,
-                    "weixinid": null,
-                    "birthDay": null,
-                    "bloodType": null,
-                    "constellation": null,
-                    "avatar": null,
-                    "trade": null,
-                    "address": null,
-                    "expVal": null,
-                    "integra": null,
-                    "regTime": null,
-                    "regIp": null,
-                    "loginTime": null,
-                    "loginip": null,
-                    "weiboid": null,
-                    "infoComplete": false
+    "result": [
+        {
+            "id": "8aac48364de680fd014de6830c3a0000",
+            "user": {
+                "id": "8aac48364dd68c74014dd6c031f10000",
+                "username": "chxy020",
+                "verified": true,
+                "cnname": "ToT",
+                "realName": "陈宣宇",
+                "ename": "chenxy",
+                "sex": {
+                    "id": "404040e64dd26ab5014dd26ac64e0014",
+                    "name": "女",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "sex"
                 },
-                "readed": false
-            }
-        ]
-    },
+                "mobile": "15810880522",
+                "intro": "反反复复",
+                "email": "",
+                "qqnum": null,
+                "qqid": null,
+                "weixinnum": null,
+                "weixinid": null,
+                "birthDay": null,
+                "bloodType": {
+                    "id": "404040e64dd26ab5014dd26ac3bf0004",
+                    "name": "AB",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "blood"
+                },
+                "constellation": {
+                    "id": "404040e64dd26ab5014dd26ac5e10011",
+                    "name": "摩羯座",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "constellation"
+                },
+                "avatar": null,
+                "trade": "IT",
+                "address": "beijing123",
+                "expVal": 0,
+                "integra": 0,
+                "regTime": "2015-06-09 13:17:09",
+                "regIp": "211.103.234.234",
+                "loginTime": "2015-06-11 22:19:18",
+                "loginip": "175.25.169.70",
+                "weiboid": null,
+                "infoComplete": true
+            },
+            "city": null,
+            "districtName": "定福庄东领鉴筑",
+            "houseType": null,
+            "area": 640,
+            "decorateType": null,
+            "decorateBudget": null,
+            "launchDate": "2014-05-13 00:00:00",
+            "decorateDate": null
+        }
+    ],
     "status": "OK"
     }
