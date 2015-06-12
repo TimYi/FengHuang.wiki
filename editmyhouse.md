@@ -40,7 +40,7 @@
  **返回示例**  
 
     {
-    "result": [
+    "result": 
         {
             "id": "8aac48364de680fd014de6830c3a0000",
             "user": {
@@ -100,6 +100,6 @@
             "launchDate": "2014-05-13 00:00:00",
             "decorateDate": null
         }
-    ],
+    ,
     "status": "OK"
     }
