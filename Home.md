@@ -70,6 +70,7 @@ Welcome to the FengHuang wiki!
 ### 收藏接口
 * [收藏某种资源](collect)
 * [我的收藏列表](mycollects)
+* [查看我的收藏【新增】](mycollect)
 
 ### 优惠券接口
 * [我的优惠券列表](coupons)
