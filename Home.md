@@ -45,7 +45,8 @@ Welcome to the FengHuang wiki!
 * [修改个人信息](editProfile)
 * [获取我的收藏列表](mycollects)
 * [获取我的评论列表](mycomments)
-* [获取我的留言列表【修改】](mymessages)
+* [获取我的留言列表](mymessages)
+* [获取信息数量【新增】](myinfoCounts)
 
 ### 用户房屋信息接口
 
