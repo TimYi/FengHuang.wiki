@@ -40,12 +40,20 @@ Welcome to the FengHuang wiki!
 
 ### 用户相关接口
 
-* [绑定手机号码【新增】](bindMobile)
-* [获取个人信息【新增】](getProfile)
-* [修改个人信息【新增】](editProfile)
+* [绑定手机号码](bindMobile)
+* [获取个人信息](getProfile)
+* [修改个人信息](editProfile)
 * [获取我的收藏列表](mycollects)
 * [获取我的评论列表](mycomments)
 * [获取我的留言列表【修改】](mymessages)
+
+### 用户房屋信息接口
+
+* [获取个人房屋信息列表【新增】](myhouses)
+* [获取个人房屋信息【新增】](myhouse)
+* [修改个人房屋信息【新增】](editmyhouse)
+* [添加个人房屋信息【新增】](addmyhouse)
+* [删除个人房屋信息【新增】](deletemyhouse)
 
 ### 预约接口
 * [预约](appoint)
