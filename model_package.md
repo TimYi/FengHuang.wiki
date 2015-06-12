@@ -28,8 +28,11 @@
     scrambleCycleStatus:抢购周期状态，为枚举值：PREPARING 抢购开始之前的准备阶段，SCRAMBLING 抢购中，FINISHED 抢购结束
     appointCycleStatus:预约周期状态，为枚举值：APPOINTING 预约中，CLOSED 关闭预约功能
 
-    hasAppointed:是否已经预约了指定套餐，布尔值。这个字段需要传用户token给后台，否则一律显示false
-    前端需要根据用户是否登录，以及hasAppointed字段，展示套餐的不同状态。例如：
+    hasAppointed:【是否已经预约了指定套餐】，布尔值。这个字段需要传用户token给后台，否则一律显示false
+    couldAppoint:【是否可以预约套餐】，布尔值。如果用户信息不完整，或者由于之前预约过其它套餐等不符合预约套餐规则，返回false
+    reasonForCantAppoint:【不能预约套餐的原因】，例如：“用户未登录”，“预约未开始”，“预约期已结束”，“一个月内不能重复预约”
+    
+    前端需要根据用户是否登录，以及hasAppointed和couldAppoint字段，展示套餐的不同状态。例如：
     1、用户未登录，套餐上显示预约，或者其它信息，引导用户登录，并完善个人信息。
     2、用户已经登录，但是没有预约套餐，appointCycleStatus为APPOINTING，则显示预约套餐，引导用户预约。
     3、如果用户已登录，但是没有预约，并且appointCycleStatus为CLOSED，则显示请下次预约之类信息。
