@@ -78,6 +78,7 @@ Welcome to the FengHuang wiki!
 ### 留言接口
 * [获取我的留言列表](mymessages)
 * [查看我的留言【新增】](mymessage)
+* [删除我的留言【新增】](deletemymessage)
 
 ### 产品接口
 * [套餐列表](packages)
