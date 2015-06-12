@@ -53,10 +53,11 @@
  **批量添加** 
 
     http://101.200.229.135:8080/api/admin/userGroup/addAll
-    此接口会替换原有分组。
+    方法：POST
+    contentType:application/json 【注意】
 
  **请求参数** 
 
-    和上述请求参数一样，但是要加前缀
-    list[0].* 表示添加的是第一个userGroup的参数
-    list[1].* 表示添加的是第二个userGroup的参数，以此类推
+    '[{"id":"404040e64de5887d014de5891d110000","name":"test","minExp":0,"maxExp":10000,"stars":0,"colorid":null},{"id":"404040e64de5887d014de5891d210001","name":"test1","minExp":10002,"maxExp":20000,"stars":0,"colorid":null}]'
+
+    【注意】：如果id为空，则为新增数据，如果id不为空，则认为是更新数据
