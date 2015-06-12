@@ -1,4 +1,15 @@
 Welcome to the FengHuang wiki!
+
+# 业务模型
+
+* [权限设置](model_auth)
+* [用户分类](model_user)
+* [会员分组](model_user_group)
+* [订单管理【草稿】](model_order)
+* [套餐抢购【草稿】](model_package_scramble)
+* [套餐定义【草稿】](model_package)
+* [预约过程【草稿】](model_appoint)
+
 # 接口说明
 
 * [基本数据格式](dataModel)
@@ -88,14 +99,3 @@ Welcome to the FengHuang wiki!
 * [工人管理【新增】](adminWorker)
 
 # 实体定义
-
-# 业务模型
-
-### 用户登录授权模型
-
-* [权限设置](model_auth)
-* [用户分类](model_user)
-* [会员分组](model_user_group)
-* [订单管理【草稿】](model_order)
-* [套餐抢购【草稿】](model_package_scramble)
-* [套餐定义【草稿】](model_package)
