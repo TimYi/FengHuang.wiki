@@ -43,10 +43,7 @@ Welcome to the FengHuang wiki!
 * [绑定手机号码](bindMobile)
 * [获取个人信息](getProfile)
 * [修改个人信息](editProfile)
-* [获取我的收藏列表](mycollects)
-* [获取我的评论列表](mycomments)
-* [获取我的留言列表](mymessages)
-* [获取信息数量【新增】](myinfoCounts)
+* [获取我的未读信息数量【新增】](myinfoCounts)
 
 ### 用户房屋信息接口
 
@@ -82,12 +79,17 @@ Welcome to the FengHuang wiki!
 ### 评论接口
 * [某个资源评论列表](comments)
 * [发表评论](comment)
+* [获取我的评论列表](mycomments)
 
 ### 收藏接口
 * [收藏某种资源](collect)
+* [我的收藏列表](mycollects)
 
 ### 优惠券接口
 * [我的优惠券列表](coupons)
+
+### 留言接口
+* [获取我的留言列表](mymessages)
 
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
