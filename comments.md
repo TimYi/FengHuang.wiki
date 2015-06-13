@@ -14,6 +14,9 @@
      
     id:id
     content:评论内容
+    column:栏目标题
+    replyNumber:回复数量
+    createTime:创建时间
     reply:回复对象 {  
         id:被回复评论id
         name:被回复用户的名称
