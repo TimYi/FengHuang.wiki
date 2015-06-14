@@ -10,9 +10,8 @@
      
     token:用户凭据
     typeid:预约类别（字典类型名称：appoint）
-    areaid:地区id
-    address:手动填写地址
-    mobile:电话号码
+    mobile:电话号码，暂时这个字段不需要传，会默认使用用户绑定手机号码
+    validater:根据用户绑定手机号码，发送的短信验证码
     
  **返回示例**  
 
