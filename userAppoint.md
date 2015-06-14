@@ -15,11 +15,8 @@
      
     id:id
     type:预约类型，详见字典列表——appoint
-    address:地址
     mobile:手机号码
-    appointTime:预约时间，格式：yyyy-MM-dd
-    area:用户在系统中选择的地区
-    address:用户输入的详细地址
+    createTime:申请预约时间
     
  **返回示例**  
 
@@ -33,21 +30,7 @@
             "attr2": null,
             "type": "appoint"
         },
-        "address": null,
-        "mobile": null,
-        "appointTime": null,
-        "areaid": null,
-        "area": {
-            "id": "404040e64d941482014d94148bb70000",
-            "name": "朝阳",
-            "countryid": null,
-            "country": null,
-            "cityid": null,
-            "city": null,
-            "provid": null,
-            "prov": null,
-            "fullName": "null null null 朝阳"
-        }
+        "mobile": null, 
     },
     "status": "OK"
     }
