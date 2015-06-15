@@ -9,75 +9,34 @@
 
  **显示字段**  
 
-    menu:栏目 {
-        id
-        name
-        description
-    }
-    brand:品牌{
-        id
-        name
-    }
-    title:标题
-    marketPrice:市场价格
-    salePrice:实际售价
-    housenum:库存
-    housewarn:是否警告 boolean
-    warnnum:开始警告数量	
-    description:摘要
-    content:内容，富文本
-    mainPic:主图 {
-        id:图片id
-        url:图片url
-    }
-    thumbnails:缩略图
-    pics:轮播图片数组	
-    houseType:房屋类型 {
-        id
-        name
-        type:类别所属类型，请理解字典列表定义方式
-    }
-    decorateType:装修类别，字典类
-    responseType：半包、全包，字典类
-    workingDays:工期 double	
-    keywrods:关键字 string
-    details:装修细节 {
-        ordernum:序列 int
-	position:装修位置 如厨房 string
-	meterial:材料 string
-	count:数量 string
-	description:细节描述 string
-    }
-        
+    id:id
+    price:套餐价格
+    deposit:订金金额
+    description:套餐描述
+    inStock:库存
+    saleNumber:卖出套餐数量
+    decorate:装修方式，string
+    mainPic:主图
+    scrambleStartTime:抢购开始时间
+    scrambleEndTime:抢购截止时间
+    status:套餐状态，PREPARE,SCRAMBLE,FINISH; 
+    hasAppointed:用户是否预约
+    couldAppoint:是否可以预约
+    reasonForCantAppoint:不能预约原因        
 
  **传参字段** 
  
-    menuid:栏目id
-    brandid:品牌id
-    title:标题
-    marketPrice:市场价格
-    salePrice:实际售价
-    housenum:库存
-    housewarn:是否警告 boolean
-    warnnum:开始警告数量	
-    description:摘要
-    content:内容，富文本
-    mainPicFile:图片，直接用input type=file即可
-    thumbnailsFile:缩略图
-    picFiles:组图，直接用input type=file，name写多个一样的即可。	
-    houseTypeId:房屋类型id，
-    decorateTypeId:装修
-    decorateType:装修类别，字典类
-    responseTypeId：全包、半包类型id
-    workingDays:工期 double	
-    keywrods:关键字 string
-    details:装修细节 {
-        ordernum:序列 int
-	position:装修位置 如厨房 string
-	meterial:材料 string
-	count:数量 string
-	description:细节描述 string
-    }  注意，每次details是值类型，每次新增或者更新，都要用嵌套的方式传输details的全部内容。
+    id:id
+    price:套餐价格
+    deposit:订金金额
+    description:套餐描述
+    inStock:库存
+    saleNumber:卖出套餐数量
+    decorate:装修方式，string
+    mainPicFile:主图,input type=file
+    scrambleStartTime:抢购开始时间
+    scrambleEndTime:抢购截止时间
+    status:套餐状态，PREPARE,SCRAMBLE,FINISH; 
 
  **返回示例**  
 
