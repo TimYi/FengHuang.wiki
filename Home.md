@@ -101,7 +101,7 @@ Welcome to the FengHuang wiki!
 * [品牌管理](adminBrand)
 * [品牌类型管理](adminBrandType)
 * [栏目管理](adminMenu)
-* [套餐管理](adminPackage)
+* [套餐管理【修改】](adminPackage)
 * [案例管理](adminCase)
 * [文章管理](adminArtical)
 * [角色管理](adminRole)
