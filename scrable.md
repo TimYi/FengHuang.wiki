@@ -17,6 +17,27 @@
     result中为新生成的订单id
 
     {
-        "result": "8aac48364d949b49014d94b2b3510001",
-        "status": "OK"
+    "result": {
+        "id": "8aac48364df6c666014df6c774860001",
+        "price": 2000,
+        "status": null,
+        "count": 1,
+        "name": null,
+        "type": null,
+        "mainPic": null,
+        "shopid": null,
+        "shop": null,
+        "good": {
+            "id": "8aac48364df6c666014df6c774630000",
+            "name": null,
+            "price": 2000,
+            "realPrice": 2000,
+            "type": null,
+            "mainPic": null,
+            "mobile": null,
+            "decoratingPackage": null,
+            "decorateCase": null
+        }
+    },
+    "status": "OK"
     }
