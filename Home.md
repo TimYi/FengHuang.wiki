@@ -55,6 +55,7 @@ Welcome to the FengHuang wiki!
 
 ### 预约接口
 * [预约](appoint)
+* [预约套餐](appointPackage)
 * [我的预约列表](userAppoints)
 * [个人预约详情](userAppoint)
 
