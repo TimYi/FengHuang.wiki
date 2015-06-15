@@ -82,12 +82,12 @@ Welcome to the FengHuang wiki!
 * [删除我的留言【新增】](deletemymessage)
 
 ### 产品接口
-* [套餐列表](packages)
-* [套餐详情](package)
+* [套餐列表【修改】](packages)
+* [套餐详情【修改】](package)
 * [装修案例列表](cases)
 * [案例详情](case)
-* [预约套餐](appointPackage)
-* [抢购套餐](scrable)
+* [预约套餐【新增】](appointPackage)
+* [抢购套餐【修改】](scrable)
 
 ### 文章接口
 * [文章列表](articals)
