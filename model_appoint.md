@@ -23,4 +23,5 @@
 
     1、简化处理，除了【增删查】之外，不考虑更多设计。
     2、设计一个状态字段processingStatus，后台可以更改预约处理状态，预想设计成WAITING,PROCESSING,COMPLETE,CANCEL四种状态。
-    
+    ![](http://a3.qpic.cn/psb?/V13ge4fT0Jk6yV/rXrhKwwA1ycIoom8BYLTh6Lc1HaiIoJ1bIXorsk4gTM!/m/dCIAAAAAAAAAnull&bo=gAJwBIACcAQFByQ!&rf=photolist&t=5)
+    ![](http://a2.qpic.cn/psb?/V13ge4fT0Jk6yV/SIu*qiuWLrYwpVpI5j8*ZTDaeIlXfH8jw.F1N0Xmj*s!/m/dCUAAAAAAAAAnull&bo=gAJwBIACcAQFByQ!&rf=photolist&t=5)
