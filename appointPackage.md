@@ -18,12 +18,6 @@
  **返回示例**  
 
     {
-        "result": {
-            "totalCount": 0,
-            "totalPages": 0,
-            "page": 0,
-            "size": 2,
-            "result": []
-        },
+        "result": "预约成功",
         "status": "OK"
     }
