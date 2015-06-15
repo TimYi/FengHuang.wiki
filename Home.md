@@ -86,10 +86,8 @@ Welcome to the FengHuang wiki!
 * [套餐详情](package)
 * [装修案例列表](cases)
 * [案例详情](case)
+* [预约套餐](appointPackage)
 * [抢购套餐](scrable)
-* [获取套餐订单详情](packageDetail)
-* [完善套餐订单内容](addDetail)
-* [确认订单](confirm)
 
 ### 文章接口
 * [文章列表](articals)
