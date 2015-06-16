@@ -6,9 +6,23 @@
  **请求方式**  
     
     GET  
+
  **请求参数**  
     page:页码
     size:大小
+    tags:过滤标签组，过滤方式为and过滤，即筛选后的资源拥有全部这些标签
+
+ **返回参数**  
+    套餐名称	packageName	499套餐 							string
+    风格		stype			欧式						string
+    空间		space			书房、厨房					string
+    户型		houseType		二居室						string
+    价格		price			51888						double
+    面积		area			88.85					        double
+    描述		description		三居80㎡简装499套餐简欧案例	                string
+    案例编号	code			AL10230405（手动输入）			        string
+    TAG		tags			公寓 卧室 简欧（like匹配）		        string
+    图片        mainPic                 图片{id,url}                                     media
     
  **返回示例**  
 
@@ -16,85 +30,54 @@
     "result": {
         "totalCount": 2,
         "totalPages": 1,
-        "page": 0,
+        "page": 1,
         "size": 8,
         "result": [
             {
-                "id": "404040e64d8fcb55014d8fcb65760001",
-                "title": "test",
-                "menuid": "404040e64d8f7405014d8f740fb40000",
-                "menu": "test",
-                "brandid": "404040e64d8f7710014d8f771afb0000",
-                "brand": "test",
-                "mainPic": {
-                    "id": "404040e64d934f1c014d934f28160000",
-                    "url": "localhost:8080/fenghuangzhujia/image/74f1685a-6592-46da-8606-0490adad8bc2.png"
-                },
-                "thumbnails": null,
-                "pics": [],
-                "houseArea": null,
-                "totalPrice": null,
-                "category": null,
-                "style": null,
-                "apartmentType": {
-                    "id": "404040e64d8f6dc0014d8f6dd137000a",
-                    "name": "三居室",
-                    "attr": null,
-                    "attr2": null,
-                    "type": "apartment"
-                },
-                "promise": null,
+                "id": "404040e64dfb49c7014dfb49d55b0000",
+                "name": "凤凰筑家装修案例",
+                "packageName": null,
+                "style": "美式",
+                "space": null,
+                "houseType": null,
+                "price": 58888,
+                "area": 88.85,
                 "description": null,
-                "keywords": null,
-                "details": [
+                "code": null,
+                "mainPic": null,
+                "tags": [
                     {
-                        "ordernum": 1,
-                        "position": null,
-                        "meterial": "白银",
-                        "count": "不限",
-                        "description": null
+                        "name": "499套餐"
+                    },
+                    {
+                        "name": "简约"
+                    },
+                    {
+                        "name": "厨房"
                     }
                 ]
             },
             {
-                "id": "404040e64d934c38014d934c48300002",
-                "title": "test",
-                "menuid": "404040e64d8f7405014d8f740fb40000",
-                "menu": "test",
-                "brandid": "404040e64d8f7710014d8f771afb0000",
-                "brand": "test",
-                "mainPic": {
-                    "id": "404040e64d934c38014d934c48110000",
-                    "url": "localhost:8080/fenghuangzhujia/image/34afbdee-d313-47f7-8cbc-8346b4d7aa9d.png"
-                },
-                "thumbnails": null,
-                "pics": [
-                    {
-                        "id": "404040e64d934c38014d934c48300001",
-                        "url": "localhost:8080/fenghuangzhujia/image/23060d10-02a8-458a-8682-18fc2a875d26.png"
-                    }
-                ],
-                "houseArea": null,
-                "totalPrice": null,
-                "category": null,
-                "style": null,
-                "apartmentType": {
-                    "id": "404040e64d8f6dc0014d8f6dd137000a",
-                    "name": "三居室",
-                    "attr": null,
-                    "attr2": null,
-                    "type": "apartment"
-                },
-                "promise": null,
+                "id": "404040e64dfb4dc2014dfb4dd2710000",
+                "name": "凤凰筑家装修案例",
+                "packageName": null,
+                "style": "美式",
+                "space": null,
+                "houseType": null,
+                "price": 58888,
+                "area": 88.85,
                 "description": null,
-                "keywords": null,
-                "details": [
+                "code": null,
+                "mainPic": null,
+                "tags": [
                     {
-                        "ordernum": 1,
-                        "position": null,
-                        "meterial": "白银",
-                        "count": "不限",
-                        "description": null
+                        "name": "499套餐"
+                    },
+                    {
+                        "name": "美式"
+                    },
+                    {
+                        "name": "厨房"
                     }
                 ]
             }
