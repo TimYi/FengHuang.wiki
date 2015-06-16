@@ -13,6 +13,7 @@
     tags:过滤标签组，过滤方式为and过滤，即筛选后的资源拥有全部这些标签
 
  **返回参数**  
+
     套餐名称	packageName	499套餐 							string
     风格		stype			欧式						string
     空间		space			书房、厨房					string
