@@ -12,30 +12,16 @@
 
  **返回参数**  
      
-    id：id
-    title:标题
-    menuid:所属栏目id
-    munu:栏目名称
-    brandid:品牌id
-    brand:品牌名称
-    mainPic:主图
-    thumbnails:缩略图
-    pics:轮播图
-    houseArea:房屋面积
-    totalPrice：总价
-    category：类别，详见字典列表——category
-    style：风格，详见字典列表——style
-    apartmentType:户型，详见字典列表——apartment
-    promise：承诺
-    descripton:描述
-    keywords：关键词
-    details：装修细节，是一个数组 [
-         ordernum: 序号,
-         position: 装修位置,
-         meterial: 用材,
-         count: 数量,
-         description: 描述
-    ]
+     套餐名称	packageName	499套餐 							string
+    风格		stype			欧式						string
+    空间		space			书房、厨房					string
+    户型		houseType		二居室						string
+    价格		price			51888						double
+    面积		area			88.85					        double
+    描述		description		三居80㎡简装499套餐简欧案例	                string
+    案例编号	code			AL10230405（手动输入）			        string
+    TAG		tags			公寓 卧室 简欧（like匹配）		        string
+    图片        mainPic                 图片{id,url}                                     media
 
  **返回示例**  
 
