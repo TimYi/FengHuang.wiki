@@ -41,39 +41,26 @@
 
     {
     "result": {
-        "id": "404040e64d8fcb55014d8fcb65760001",
-        "title": "test",
-        "menuid": "404040e64d8f7405014d8f740fb40000",
-        "menu": "test",
-        "brandid": "404040e64d8f7710014d8f771afb0000",
-        "brand": "test",
-        "mainPic": {
-            "id": "404040e64d934f1c014d934f28160000",
-            "url": "localhost:8080/fenghuangzhujia/image/74f1685a-6592-46da-8606-0490adad8bc2.png"
-        },
-        "thumbnails": null,
-        "pics": [],
-        "houseArea": null,
-        "totalPrice": null,
-        "category": null,
-        "style": null,
-        "apartmentType": {
-            "id": "404040e64d8f6dc0014d8f6dd137000a",
-            "name": "三居室",
-            "attr": null,
-            "attr2": null,
-            "type": "apartment"
-        },
-        "promise": null,
+        "id": "404040e64dfb49c7014dfb49d55b0000",
+        "name": "凤凰筑家装修案例",
+        "packageName": null,
+        "style": "美式",
+        "space": null,
+        "houseType": null,
+        "price": 58888,
+        "area": 88.85,
         "description": null,
-        "keywords": null,
-        "details": [
+        "code": null,
+        "mainPic": null,
+        "tags": [
             {
-                "ordernum": 1,
-                "position": null,
-                "meterial": "白银",
-                "count": "不限",
-                "description": null
+                "name": "简约"
+            },
+            {
+                "name": "厨房"
+            },
+            {
+                "name": "499套餐"
             }
         ]
     },
