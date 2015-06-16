@@ -84,9 +84,9 @@ Welcome to the FengHuang wiki!
 ### 产品接口
 * [套餐列表【修改】](packages)
 * [套餐详情【修改】](package)
-* [案例标签列表](caseTags)
-* [装修案例列表](cases)
-* [案例详情](case)
+* [案例标签列表【修改】](caseTags)
+* [装修案例列表【修改】](cases)
+* [案例详情【修改】](case)
 * [预约套餐【新增】](appointPackage)
 * [抢购套餐【修改】](scrable)
 
