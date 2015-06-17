@@ -23,6 +23,7 @@
     blood:血型
     constellation:星座
     color:颜色
+    worker:工人工种
     
  **返回示例**  
 
