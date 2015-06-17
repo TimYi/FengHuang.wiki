@@ -10,6 +10,7 @@
      
     sourceid:来源id
     column:栏目标题
+    type:资源类型，为枚举值：ARTICAL,PACKAGE,CASE;
     token:用户凭据
     replyid:如果是回复某条评论，传被评论的id，否则不传
     url:当前地址url，可选
