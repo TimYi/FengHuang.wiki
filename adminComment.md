@@ -1,6 +1,8 @@
  **请求URL**  
     
     http://101.200.229.135:8080/api/admin/comment
+    【注】comment为评论对象，是一个聚合跟，评论为commentItem，所有commentItem都是对comment实体进行评论。
+    例如：对某个套餐的评论，comment就是套餐的一个快照，通过id关联，commentItem是具体的每一条评论。
 
  **字段说明** 
  
