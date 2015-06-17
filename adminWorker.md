@@ -12,6 +12,8 @@
     id:id
     expVal:工人经验
     user:用户信息，同普通用户
+    name:工人真实姓名
+    type:字典类型——worker
 
  **传参字段**   
 
