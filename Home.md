@@ -34,7 +34,7 @@ Welcome to the FengHuang wiki!
 
 * [新用户注册【公用】](regist)
 * [用户登录【公用】](login)
-* [修改密码【公用】【新增】](changePassword)
+* [修改密码【公用】](changePassword)
 
 ## 前端接口
 
@@ -43,15 +43,15 @@ Welcome to the FengHuang wiki!
 * [绑定手机号码](bindMobile)
 * [获取个人信息](getProfile)
 * [修改个人信息](editProfile)
-* [获取我的未读信息数量【新增】](myinfoCounts)
+* [获取我的未读信息数量](myinfoCounts)
 
 ### 用户房屋信息接口
 
-* [获取个人房屋信息列表【新增】](myhouses)
-* [获取个人房屋信息【新增】](myhouse)
-* [修改个人房屋信息【新增】](editmyhouse)
-* [添加个人房屋信息【新增】](addmyhouse)
-* [删除个人房屋信息【新增】](deletemyhouse)
+* [获取个人房屋信息列表](myhouses)
+* [获取个人房屋信息](myhouse)
+* [修改个人房屋信息](editmyhouse)
+* [添加个人房屋信息](addmyhouse)
+* [删除个人房屋信息](deletemyhouse)
 
 ### 预约接口
 * [预约](appoint)
@@ -82,19 +82,19 @@ Welcome to the FengHuang wiki!
 * [删除我的留言](deletemymessage)
 
 ### 产品接口
-* [套餐列表【修改】](packages)
-* [套餐详情【修改】](package)
-* [案例标签列表【修改】](caseTags)
-* [装修案例列表【修改】](cases)
-* [案例详情【修改】](case)
-* [预约套餐【新增】](appointPackage)
-* [抢购套餐【修改】](scrable)
+* [套餐列表](packages)
+* [套餐详情](package)
+* [案例标签列表](caseTags)
+* [装修案例列表](cases)
+* [案例详情](case)
+* [预约套餐](appointPackage)
+* [抢购套餐](scrable)
 
 ### 直播接口
 * [直播列表【新增】](lives)
 * [直播详情【新增】](liveDetail)
 * [我的直播列表【新增】](myLives)
-* [我的直播详情](myLive)
+* [我的直播详情【新增】](myLive)
 
 ### 文章接口
 * [文章列表](articals)
@@ -108,15 +108,17 @@ Welcome to the FengHuang wiki!
 * [品牌管理](adminBrand)
 * [品牌类型管理](adminBrandType)
 * [栏目管理](adminMenu)
-* [套餐管理【修改】](adminPackage)
-* [案例管理【修改】](adminCase)
+* [套餐管理](adminPackage)
+* [案例管理](adminCase)
 * [文章管理](adminArtical)
 * [角色管理](adminRole)
 * [优惠券定义管理](adminCouponsDef)
 * [评论集合管理](adminComment)
 * [评论管理](adminCommentItem)
-* [留言管理【新增】](adminMessage)
-* [分组管理【新增】](adminUserGroup)
-* [工人管理【新增】](adminWorker)
+* [留言管理](adminMessage)
+* [分组管理](adminUserGroup)
+* [工人管理【修改】](adminWorker)
+* [直播【新增】](adminLive)
+* [每日直播详情【新增】](adminLiveDetail)
 
 # 实体定义
