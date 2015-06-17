@@ -71,15 +71,15 @@ Welcome to the FengHuang wiki!
 ### 收藏接口
 * [收藏某种资源](collect)
 * [我的收藏列表](mycollects)
-* [查看我的收藏【新增】](mycollect)
+* [查看我的收藏](mycollect)
 
 ### 优惠券接口
 * [我的优惠券列表](coupons)
 
 ### 留言接口
 * [获取我的留言列表](mymessages)
-* [查看我的留言【新增】](mymessage)
-* [删除我的留言【新增】](deletemymessage)
+* [查看我的留言](mymessage)
+* [删除我的留言](deletemymessage)
 
 ### 产品接口
 * [套餐列表【修改】](packages)
@@ -89,6 +89,12 @@ Welcome to the FengHuang wiki!
 * [案例详情【修改】](case)
 * [预约套餐【新增】](appointPackage)
 * [抢购套餐【修改】](scrable)
+
+### 直播接口
+* [直播列表【新增】](lives)
+* [直播详情【新增】](liveDetail)
+* [我的直播列表【新增】](myLives)
+* [我的直播详情](myLive)
 
 ### 文章接口
 * [文章列表](articals)
