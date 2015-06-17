@@ -103,7 +103,7 @@ Welcome to the FengHuang wiki!
 * [品牌类型管理](adminBrandType)
 * [栏目管理](adminMenu)
 * [套餐管理【修改】](adminPackage)
-* [案例管理](adminCase)
+* [案例管理【修改】](adminCase)
 * [文章管理](adminArtical)
 * [角色管理](adminRole)
 * [优惠券定义管理](adminCouponsDef)
