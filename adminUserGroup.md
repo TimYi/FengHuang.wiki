@@ -58,6 +58,6 @@
 
  **请求参数** 
 
-    '[{"id":"404040e64de5887d014de5891d110000","name":"test","minExp":0,"maxExp":10000,"stars":0,"colorid":null},{"id":"404040e64de5887d014de5891d210001","name":"test1","minExp":10002,"maxExp":20000,"stars":0,"colorid":null}]'
+    '[{"id":"404040e64de5887d014de5891d110000","name":"test","minExp":0,"maxExp":10000,"stars":0,"colorId":null},{"id":"404040e64de5887d014de5891d210001","name":"test1","minExp":10002,"maxExp":20000,"stars":0,"colorId":null}]'
 
     【注意】：如果id为空，则为新增数据，如果id不为空，则认为是更新数据
