@@ -27,7 +27,7 @@
     minExp:最小经验值
     maxExp:最大经验值
     stars:星数
-    colorid:字典类id，详见字典列表——color
+    colorId:字典类id，详见字典列表——color
 
  **返回示例**   
 
