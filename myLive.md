@@ -24,6 +24,10 @@
     startDate:开工日期
     shouldShow:是否对公众展示
     status:施工阶段，枚举字段：进行中,已交房,验收中;
+    mainPic:主图，媒体类型 {
+        id:id
+        url:访问地址
+    }
     lives:每日直播详情，为数组。 {
         id:id
         day:第几天
