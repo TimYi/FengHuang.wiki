@@ -11,6 +11,7 @@
      
     token:用户凭据
     decoratePackageId:套餐id
+    cityId:城市id
     mobile:电话号码，暂时这个字段不需要传，会默认使用用户绑定手机号码
     realName:用户真实姓名
     validater:根据用户绑定手机号码，发送的短信验证码
