@@ -121,4 +121,6 @@ Welcome to the FengHuang wiki!
 * [直播【新增】](adminLive)
 * [每日直播详情【新增】](adminLiveDetail)
 
-# 实体定义
+# 服务器配置
+
+* [服务器配置记录](serverConfig)
