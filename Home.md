@@ -5,7 +5,7 @@ Welcome to the FengHuang wiki!
 * [权限设置](model_auth)
 * [用户分类](model_user)
 * [会员分组](model_user_group)
-* [支付过程【草稿】](model_appoint)
+* [支付过程【草稿】](model_pay)
 * [订单管理【草稿】](model_order)
 * [套餐抢购](model_package_scramble)
 * [套餐定义](model_package)
