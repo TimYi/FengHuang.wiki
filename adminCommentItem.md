@@ -18,6 +18,8 @@
     ip:ip地址
     sourceid:来源id
     url：来源url
+    column:栏目名称 string
+    type:栏目类型 string
 
  **传参字段**   
 
