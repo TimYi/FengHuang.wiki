@@ -16,29 +16,61 @@
     {
     "result": [
         {
-            "id": "404040e64dae80e2014dae80ed860000",
-            "userid": null,
-            "name": "test",
-            "defid": null,
-            "constrain": {
-                "id": "404040e64dae78ed014dae78fbd70001",
-                "type": "GENERIC",
-                "name": "test"
+            "id": "404040e64e2f5993014e2f59a20d0000",
+            "user": {
+                "id": "8aac48364dd68c74014dd6c031f10000",
+                "username": "chxy020",
+                "verified": true,
+                "cnname": "TTTTT",
+                "realName": "DDDD",
+                "ename": "FFFFF",
+                "sex": {
+                    "id": "404040e64dd26ab5014dd26ac64e0014",
+                    "name": "女",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "sex"
+                },
+                "mobile": "15810880522",
+                "intro": "fffsdfsfdsdf",
+                "email": "FFFF",
+                "qqnum": null,
+                "qqid": null,
+                "weixinnum": null,
+                "weixinid": null,
+                "birthDay": null,
+                "bloodType": {
+                    "id": "404040e64dd26ab5014dd26ac3320001",
+                    "name": "A",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "blood"
+                },
+                "constellation": {
+                    "id": "404040e64dd26ab5014dd26ac41c0007",
+                    "name": "双鱼座",
+                    "attr": null,
+                    "attr2": null,
+                    "type": "constellation"
+                },
+                "avatar": null,
+                "trade": "",
+                "address": "",
+                "expVal": 0,
+                "integra": 0,
+                "regTime": "2015-06-09 13:17:09",
+                "regIp": "211.103.234.234",
+                "loginTime": "2015-06-26 10:26:08",
+                "loginip": "211.103.234.234",
+                "weiboid": null,
+                "infoComplete": true
             },
-            "constrainType": "GENERIC",
-            "constrainName": "test",
-            "stragy": {
-                "id": "404040e64dae78ed014dae78fbd70002",
-                "type": "QUOTA",
-                "name": "test",
-                "couponsMoney": 12
-            },
-            "stragyType": "QUOTA",
-            "stragyName": "test",
-            "couponsMoney": null,
-            "expireTime": null,
-            "expired": false,
-            "used": false
+            "name": "测试优惠券",
+            "couponsMoney": 100,
+            "expireTime": "2015-06-26 18:11:19",
+            "expired": true,
+            "used": false,
+            "readed": false
         }
     ],
     "status": "OK"
