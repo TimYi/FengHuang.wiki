@@ -11,6 +11,7 @@ Welcome to the FengHuang wiki!
 * [套餐定义](model_package)
 * [预约过程](model_appoint)
 * [优惠券](model_coupons)
+* [系统留言](model_message)
 
 # 接口说明
 
