@@ -20,6 +20,8 @@
     url：来源url
     column:栏目名称 string
     type:栏目类型 string
+    createTime:创建时间
+    replyNumber:回复数量
 
  **传参字段**   
 
