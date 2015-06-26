@@ -115,7 +115,7 @@ Welcome to the FengHuang wiki!
 * [案例管理](adminCase)
 * [文章管理](adminArtical)
 * [角色管理](adminRole)
-* [优惠券管理](adminCouponsDef)
+* [优惠券管理](adminCoupons)
 * [评论集合管理](adminComment)
 * [评论管理](adminCommentItem)
 * [留言管理](adminMessage)
