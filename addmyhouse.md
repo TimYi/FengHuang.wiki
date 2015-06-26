@@ -12,8 +12,8 @@
     token:用户凭据
     cityId：城市id
     districtName:小区名称
-    houseTypeId：房屋类型id
-    decorateTypeId：装修类型id
+    houseTypeId：房屋类型id，字典类型——house
+    decorateTypeId：装修类型id，字典类型——decorate
     area：房屋面积
     decorateBudget：装修预算
     launchDate:交房日期（yyyy-MM-dd）
