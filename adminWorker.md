@@ -19,6 +19,8 @@
 
     username:用户名
     password:密码
+    name:工人姓名
+    typeId:字典类型id——worker
     【注】由于还没有体详细的字段，所以还没有可以用于更新的字段，以上两个字段只能用于保存新工人。
     保存工人接口会完成以下事情：
     1、根据username和password创建一个新用户
