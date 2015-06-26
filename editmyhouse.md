@@ -30,8 +30,8 @@
         upperArea：上级区域信息，和城市信息相同结构
     }
     districtName:小区名称
-    houseType:住宅类型，为字典类型。公寓，复式，别墅
-    decorateType：装修类型，为字典类型。简装、精装、旧房改造
+    houseType:住宅类型，为字典类型。公寓，复式，别墅，字典类型——house
+    decorateType：装修类型，为字典类型。简装、精装、旧房改造，字典类型——decorate
     area：房屋面积
     decorateBudget：装修预算
     launchDate:交房日期（yyyy-MM-dd）
