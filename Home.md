@@ -66,6 +66,9 @@ Welcome to the FengHuang wiki!
 * [我的订单列表](orders)
 * [我的订单详情](order)
 
+### 支付接口
+* [浦发支付参数计算接口](pufapay)
+
 ### 评论接口
 * [某个资源评论列表](comments)
 * [发表评论](comment)
