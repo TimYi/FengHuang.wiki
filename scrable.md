@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://101.200.229.135:8080/api/package/scramble
+    http://101.200.229.135:8080/api/product/package/scramble
     
  **请求方式**  
     
