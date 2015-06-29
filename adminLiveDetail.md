@@ -29,6 +29,7 @@
  **传参字段**   
 
     id:id
+    liveId:直播id
     day:第几天
     date:日期
     title:当日标题
