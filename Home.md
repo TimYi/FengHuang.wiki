@@ -5,8 +5,8 @@ Welcome to the FengHuang wiki!
 * [权限设置](model_auth)
 * [用户概念](model_user)
 * [会员分组](model_user_group)
-* [支付过程【草稿】](model_pay)
-* [订单管理【草稿】](model_order)
+* [支付过程【暂行】](model_pay)
+* [订单管理【暂行】](model_order)
 * [套餐抢购](model_package_scramble)
 * [套餐定义](model_package)
 * [预约过程](model_appoint)
@@ -97,10 +97,10 @@ Welcome to the FengHuang wiki!
 * [抢购套餐](scrable)
 
 ### 直播接口
-* [直播列表【新增】](lives)
-* [直播详情【新增】](liveDetail)
-* [我的直播列表【新增】](myLives)
-* [我的直播详情【新增】](myLive)
+* [直播列表](lives)
+* [直播详情](liveDetail)
+* [我的直播列表](myLives)
+* [我的直播详情](myLive)
 
 ### 文章接口
 * [文章列表](articals)
@@ -123,9 +123,9 @@ Welcome to the FengHuang wiki!
 * [评论管理](adminCommentItem)
 * [留言管理](adminMessage)
 * [分组管理](adminUserGroup)
-* [工人管理【修改】](adminWorker)
-* [直播【新增】](adminLive)
-* [每日直播详情【新增】](adminLiveDetail)
+* [工人管理](adminWorker)
+* [直播](adminLive)
+* [每日直播详情](adminLiveDetail)
 
 # 服务器配置
 
