@@ -10,7 +10,7 @@
      
     token:用户凭据
     sourceid:收藏资源id
-    type:资源类型：ARTICAL 文章,PACKAGE 套餐,CASE 案例
+    type:资源类型：ARTICAL 文章,PACKAGE 套餐,CASE 案例,Live直播
     
  **返回示例**  
 
