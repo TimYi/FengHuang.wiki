@@ -12,6 +12,7 @@ Welcome to the FengHuang wiki!
 * [预约过程](model_appoint)
 * [优惠券【重新设计】](model_coupons)
 * [系统留言](model_message)
+* [文章模块](model_artical)
 
 # 接口说明
 
