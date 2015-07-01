@@ -112,6 +112,7 @@ Welcome to the FengHuang wiki!
 ### 文章接口
 * [文章列表](articals)
 * [文章详情](artical)
+* [获取指定代码的文章](articalByCode)
 
 
 ## 后台管理接口
