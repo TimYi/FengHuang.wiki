@@ -100,8 +100,10 @@ Welcome to the FengHuang wiki!
 ### 直播接口
 * [直播列表](lives)
 * [直播详情](liveDetail)
+* [直播详情分页查询](liveDetailPage)
 * [我的直播列表](myLives)
 * [我的直播详情](myLive)
+* [我的直播详情分页查询](myLiveDetailPage)
 
 ### 文章接口
 * [文章列表](articals)
