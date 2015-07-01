@@ -127,3 +127,31 @@
     },
     "status": "OK"
     }
+
+ **添加直播图片**
+    url：http://101.200.229.135:8080/api/admin/liveDetail/{id}/pics
+    method:POST
+    参数：
+    id:路径参数，为liveDetail（每日直播详情）的id，
+    picFile:要上传的图片
+
+ **删除直播图片**
+    url：http://101.200.229.135:8080/api/admin/liveDetail/{id}/pic/{picId}
+    method:DELETE
+    参数：
+    id:路径参数，为liveDetail（每日直播详情）的id，
+    picId:路径参数，为要删除的图片的id
+
+ **添加微信互动图片**
+    url：http://101.200.229.135:8080/api/admin/liveDetail/{id}/interactPics
+    method:POST
+    参数：
+    id:路径参数，为liveDetail（每日直播详情）的id，
+    picFile:要上传的图片
+
+ **删除微信互动图片**
+    url：http://101.200.229.135:8080/api/admin/liveDetail/{id}/interactPic/{picId}
+    method:DELETE
+    参数：
+    id:路径参数，为liveDetail（每日直播详情）的id，
+    picId:路径参数，为要删除的图片的id
