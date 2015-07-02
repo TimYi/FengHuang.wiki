@@ -10,7 +10,7 @@
      
     token:用户凭据
     orderId：订单id，路径参数
-    couponsIds:用户选择使用的优惠券id，可以是多个
+    couponsId:用户选择使用的优惠券id，唯一，一次只能使用一张优惠券
     payBank:支付银行，详情请见{支付过程}附表A
     accountType:支付方式，详情见{支付过程}附表B
 
