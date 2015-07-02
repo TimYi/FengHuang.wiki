@@ -15,10 +15,6 @@
     column：栏目类别，
     house：住宅类型（公寓，复式，别墅）                             个人家装信息中用到
     decorate：装修类型（简装，精装，旧房改造）                      个人家装信息中用到
-    response：责任类别（半包、全包）  废弃
-    category：类型（客厅、全部、厨房）  废弃
-    style：风格（美式，欧式）  废弃
-    apartment：户型（三居室）  废弃
     sex:性别                                                      个人信息用到
     blood:血型                                                    个人信息用到
     constellation:星座                                            个人信息用到
