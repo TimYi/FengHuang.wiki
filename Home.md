@@ -14,7 +14,7 @@ Welcome to the FengHuang wiki!
 * [套餐抢购](model_package_scramble)
 * [套餐定义](model_package)
 * [预约过程](model_appoint)
-* [优惠券【重新设计】](model_coupons)
+* [优惠券【简版】](model_coupons)
 * [系统留言](model_message)
 * [文章模块](model_artical)
 
