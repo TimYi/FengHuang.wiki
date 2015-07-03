@@ -14,6 +14,8 @@
  **返回参数**  
      
     id:id
+    code:订单流水号
+    payTime:交易时间
     price:售出的实际价格
     status:处理状态
     count:数量
