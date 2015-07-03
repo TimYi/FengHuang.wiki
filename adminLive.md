@@ -136,3 +136,12 @@
     },
     "status": "OK"
     }
+
+ **分页获取直播详情**
+
+    url：http://101.200.229.135:8080/api/admin/live/{id}/details
+    method:GET
+    参数：
+    id:路径参数，为直播的id
+    page:页号
+    size:页码
