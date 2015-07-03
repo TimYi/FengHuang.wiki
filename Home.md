@@ -6,8 +6,8 @@ Welcome to the FengHuang wiki!
 
 # 业务模型
 
-* [权限](model_auth)
 * [用户](model_user)
+* [权限](model_auth)
 * [会员分组](model_user_group)
 * [预约过程](model_appoint)
 * [装修套餐](model_package)
