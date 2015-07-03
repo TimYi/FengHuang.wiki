@@ -20,8 +20,9 @@ Welcome to the FengHuang wiki!
 * [文章](model_article)
 * [装修案例](model_case)
 * [装修进度直播](model_live)
-* [收藏](model_live)
-* [个人家装信息](model_live)
+* [收藏](model_collect)
+* [个人家装信息](model_myhouse)
+* [地区](model_area)
 
 # 接口说明
 
