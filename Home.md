@@ -1,8 +1,5 @@
 Welcome to the FengHuang wiki!
 
-# 业务名词
-
-* [名词：直播](name_live)
 
 # 业务模型
 
