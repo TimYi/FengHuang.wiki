@@ -6,8 +6,8 @@ Welcome to the FengHuang wiki!
 
 # 业务模型
 
-* [权限设置](model_auth)
-* [用户概念](model_user)
+* [权限](model_auth)
+* [用户](model_user)
 * [会员分组](model_user_group)
 * [支付过程【暂行】](model_pay)
 * [订单管理【暂行】](model_order)
