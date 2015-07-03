@@ -9,14 +9,17 @@ Welcome to the FengHuang wiki!
 * [权限](model_auth)
 * [用户](model_user)
 * [会员分组](model_user_group)
-* [支付过程【暂行】](model_pay)
-* [订单管理【暂行】](model_order)
-* [套餐抢购](model_package_scramble)
-* [套餐定义](model_package)
 * [预约过程](model_appoint)
-* [优惠券【简版】](model_coupons)
+* [装修套餐](model_package)
+* [套餐抢购](model_package_scramble)
+* [订单支付](model_pay)
+* [订单管理](model_order)
+* [优惠券](model_coupons)
 * [系统留言](model_message)
-* [文章模块](model_artical)
+* [评论](model_comment)
+* [文章](model_artical)
+* [装修案例](model_case)
+* [装修进度直播](model_live)
 
 # 接口说明
 
