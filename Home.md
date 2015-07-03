@@ -17,7 +17,7 @@ Welcome to the FengHuang wiki!
 * [优惠券](model_coupons)
 * [系统留言](model_message)
 * [评论](model_comment)
-* [文章](model_artical)
+* [文章](model_article)
 * [装修案例](model_case)
 * [装修进度直播](model_live)
 
