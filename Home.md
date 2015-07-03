@@ -9,7 +9,7 @@ Welcome to the FengHuang wiki!
 * [用户](model_user)
 * [权限](model_auth)
 * [会员分组](model_user_group)
-* [预约过程](model_appoint)
+* [预约](model_appoint)
 * [装修套餐](model_package)
 * [套餐抢购](model_package_scramble)
 * [订单支付](model_pay)
