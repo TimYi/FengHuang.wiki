@@ -25,7 +25,8 @@
  **后台和接口交互** 
 
     1、简化处理，除了【增删查】之外，不考虑更多设计。
-    2、设计一个状态字段processingStatus，后台可以更改预约处理状态，预想设计成WAITING,PROCESSING,COMPLETE,CANCEL四种状态。
+    2、设计一个状态字段processingStatus，后台可以更改预约处理状态，预想设计成WAITING,
+    PROCESSING,COMPLETE,CANCEL四种状态。
 
 ![预约服务](http://a2.qpic.cn/psb?/V13ge4fT0Jk6yV/SIu*qiuWLrYwpVpI5j8*ZTDaeIlXfH8jw.F1N0Xmj*s!/m/dCUAAAAAAAAAnull&bo=gAJwBIACcAQFByQ!&rf=photolist&t=5)
 
