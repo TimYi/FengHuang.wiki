@@ -17,8 +17,8 @@
     saleNumber:卖出套餐数量
     decorate:装修方式，string
     mainPic:主图
-    scrambleStartTime:抢购开始时间
-    scrambleEndTime:抢购截止时间
+    scrambleStartTime:抢购开始时间（yyyy-MM-dd hh:mm:ss）
+    scrambleEndTime:抢购截止时间（yyyy-MM-dd hh:mm:ss）
     status:套餐状态，PREPARE,SCRAMBLE,FINISH; 
     hasAppointed:用户是否预约
     couldAppoint:是否可以预约
@@ -34,8 +34,8 @@
     saleNumber:卖出套餐数量
     decorate:装修方式，string
     mainPicFile:主图,input type=file
-    scrambleStartTime:抢购开始时间
-    scrambleEndTime:抢购截止时间
+    scrambleStartTime:抢购开始时间（yyyy-MM-dd hh:mm:ss）
+    scrambleEndTime:抢购截止时间（yyyy-MM-dd hh:mm:ss）
     status:套餐状态，PREPARE,SCRAMBLE,FINISH; 
 
  **返回示例**  
