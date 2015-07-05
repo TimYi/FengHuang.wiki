@@ -10,40 +10,25 @@
  **显示字段**  
 
     id:id
-    menu {
+    code:唯一编码，容易识别。
+    menu（栏目管理，暂时用不到） {
         id
         name
         description
     }
     title:标题
-    source:来源
-    sourceLink:来源链接
-    author:作者
-    keywords:关键字
-    description:描述
-    content:富文本，内容
-    mainPic:主图 {
-        id
-        url
-    }
-    thumbnails:缩略图
-    pics：轮播图
-    hits:点击数        
+    author:作者    string
+    content:富文本，内容   
+    hits:点击数     
 
  **传参字段** 
 
     id:id
+    code:助记标识
     menuid:栏目id
     title:标题
-    source:来源
-    sourceLink:来源链接
     author:作者
-    keywords:关键字
-    description:描述
     content:富文本，内容
-    mainPicFile:input type=file
-    thumbnailsFile:input type=file
-    picFiles:轮播图 input type=file name=一样的name
     hits:点击数
 
  **返回示例**
