@@ -89,6 +89,8 @@ Welcome to the FengHuang wiki!
 
 ### 优惠券接口
 * [我的优惠券列表](coupons)
+* [优惠券抢购信息](couponsScrambleInfo)
+* [抢购优惠券](couponsScramble)
 
 ### 留言接口
 * [获取我的留言列表](mymessages)
