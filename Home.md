@@ -142,6 +142,7 @@ Welcome to the FengHuang wiki!
 # 服务器配置
 
 * [服务器配置记录](serverConfig)
+* [数据初始化](serverInit)
 
 # 项目进度
 
