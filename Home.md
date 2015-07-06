@@ -20,7 +20,6 @@ Welcome to the FengHuang wiki!
 * [收藏](model_collect)
 * [个人家装信息](model_myhouse)
 * [地区](model_area)
-* [体验馆](model_experience)
 
 # 接口说明
 
