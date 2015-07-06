@@ -138,6 +138,7 @@ Welcome to the FengHuang wiki!
 * [工人管理](adminWorker)
 * [直播](adminLive)
 * [每日直播详情](adminLiveDetail)
+* [订单管理【新增】](adminOrder)
 
 # 服务器配置
 
