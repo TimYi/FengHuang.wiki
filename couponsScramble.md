@@ -13,6 +13,13 @@
 
  **返回参数**
 
-    返回优惠券信息，详见我的优惠券。
+    id:id
+    name:优惠券名称
+    couponsMoney:优惠金额
+    expireTime:过期时间
+    expired:是否过期
+    used:是否使用
+    readed:用户是否已读      
+    user:用户信息
     
  **返回示例**  
