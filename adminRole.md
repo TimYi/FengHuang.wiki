@@ -44,3 +44,17 @@
     },
     "status": "OK"
     }
+
+ **添加某角色的用户**
+
+    url:http://101.200.229.135:8080/api/admin/role/addRoleUser
+    method:POST
+    参数：username,password,roleName
+    返回：“添加成功”
+
+ **添加某角色的用户**
+
+    url:http://101.200.229.135:8080/api/admin/role/{id}/user/{userId}
+    method:DELETE
+    参数：id 角色id，userId 用户id，都是路径参数
+    返回：“删除成功”
