@@ -52,7 +52,7 @@
     参数：username,password,roleName
     返回：“添加成功”
 
- **添加某角色的用户**
+ **删除某角色的用户**
 
     url:http://101.200.229.135:8080/api/admin/role/{id}/user/{userId}
     method:DELETE
