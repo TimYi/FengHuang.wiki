@@ -40,7 +40,7 @@
     date:日期
     title:当日标题
     tips:温馨提示
-    workerIds:工人id数组
+    workerids:工人id数组
     picFiles:图片组，新增时有效，更新时会忽略
     interactPicFiles:微信互动图片组，新增时有效，更新时会忽略
 
