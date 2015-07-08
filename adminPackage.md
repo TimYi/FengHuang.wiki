@@ -10,6 +10,7 @@
  **显示字段**  
 
     id:id
+    name:套餐名称
     price:套餐价格
     deposit:订金金额
     description:套餐描述
@@ -27,6 +28,7 @@
  **传参字段** 
  
     id:id
+    name:套餐名称
     price:套餐价格
     deposit:订金金额
     description:套餐描述
