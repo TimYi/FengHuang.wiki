@@ -14,6 +14,7 @@
  **返回参数**  
      
     id:id
+    code:预约编号，12位，2位代码，6位日期，4位随机尾号
     type:预约类型，详见字典列表——appoint
     mobile:手机号码
     createTime:申请预约时间
