@@ -28,4 +28,23 @@
     ordernum:排序序号
     picFile:图片，input type=file
     所属产品不能修改
+
+ **返回示例**
+
+    {
+    "result": {
+        "totalCount": 1,
+        "totalPages": 1,
+        "page": 1,
+        "size": 8,
+        "result": [
+            {
+                "id": "8aac48364e720e7e014e7215fb170002",
+                "ordernum": 0,
+                "pic": null
+            }
+        ]
+    },
+    "status": "OK"
+    }
     
