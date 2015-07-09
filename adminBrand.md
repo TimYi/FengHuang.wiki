@@ -31,3 +31,28 @@
     logoFile:logo图片，input type=file
 
  **返回示例** 
+
+    {
+    "result": {
+        "totalCount": 1,
+        "totalPages": 1,
+        "page": 1,
+        "size": 8,
+        "result": [
+            {
+                "id": "8aac48364e720e7e014e720ea4dd0000",
+                "name": "东鹏",
+                "ordernum": 0,
+                "logo": null,
+                "products": [
+                    {
+                        "id": "8aac48364e720e7e014e721286310001",
+                        "name": "地面地砖",
+                        "ordernum": 0
+                    }
+                ]
+            }
+        ]
+    },
+    "status": "OK"
+    }
