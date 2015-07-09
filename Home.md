@@ -125,7 +125,6 @@ Welcome to the FengHuang wiki!
 * [后台管理接口基本说明](adminOverview)
 * [动态查询接口说明](dynamicSearch)
 * [用户管理](adminUser)
-* [品牌管理【修改中，请勿使用】](adminBrand)
 * [栏目管理](adminMenu)
 * [套餐管理](adminPackage)
 * [案例管理](adminCase)
@@ -140,7 +139,10 @@ Welcome to the FengHuang wiki!
 * [工人管理](adminWorker)
 * [直播](adminLive)
 * [每日直播详情](adminLiveDetail)
-* [订单管理【新增】](adminOrder)
+* [订单管理](adminOrder)
+* [品牌管理【新增】](adminBrand)
+* [品牌下产品管理【新增】](adminProduct)
+* [产品下主材料管理【新增】](adminMeteria)
 
 # 服务器配置
 
