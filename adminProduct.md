@@ -35,3 +35,27 @@
     不能修改所属品牌。
 
  **返回示例** 
+  
+    {
+    "result": {
+        "totalCount": 1,
+        "totalPages": 1,
+        "page": 1,
+        "size": 8,
+        "result": [
+            {
+                "id": "8aac48364e720e7e014e721286310001",
+                "name": "地面地砖",
+                "ordernum": 0,
+                "meterias": [
+                    {
+                        "id": "8aac48364e720e7e014e7215fb170002",
+                        "ordernum": 0,
+                        "pic": null
+                    }
+                ]
+            }
+        ]
+    },
+    "status": "OK"
+    }
