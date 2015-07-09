@@ -1,0 +1,31 @@
+ **请求URL**  
+    
+    http://101.200.229.135:8080/api/admin/meteria
+
+ **字段说明** 
+ 
+    字段分为显示和保存两部分。
+    保存字段会有一些关联实体的id，显示字段会把一些关联实体的内容扁平化显示。
+
+ **显示字段**  
+
+    id:id
+    ordernum:排序序号
+    pic:图片 {
+        id
+        name
+    }
+
+ **添加参数**
+
+    ordernum:排序序号
+    productId:所属产品id
+    picFile:图片，input type=file
+
+ **修改参数**
+
+    id
+    ordernum:排序序号
+    picFile:图片，input type=file
+    所属产品不能修改
+    
