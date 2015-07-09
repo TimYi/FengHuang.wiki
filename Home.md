@@ -120,6 +120,10 @@ Welcome to the FengHuang wiki!
 * [文章详情](artical)
 * [获取指定代码的文章](articalByCode)
 
+### 主材管理接口
+
+* [获取全部主材信息](meterias)
+
 
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
