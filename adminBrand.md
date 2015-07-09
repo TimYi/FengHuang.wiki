@@ -17,6 +17,7 @@
         url
     }
     products:下辖产品 {
+        id
         name:产品名称
         ordernum:排序序号
     }
