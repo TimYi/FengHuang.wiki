@@ -11,35 +11,22 @@
 
     id:id
     name:品牌名称
-    brandType:品牌类型名称
-    brandTypeId:品牌id
-    subBrands:子品牌列表
+    ordernum:排序序号
+    logo:图片 {
+        id
+        url
+    }
+    products:下辖产品 {
+        name:产品名称
+        ordernum:排序序号
+    }
         
 
  **传参字段**  
 
     id:id
     name：品牌名称
-    brandTypeId:品牌类型id
-    superBrandId:上级品牌id
+    ordernum:排序序号
+    logoFile:logo图片，input type=file
 
  **返回示例** 
-
-    {
-    "result": {
-        "totalCount": 1,
-        "totalPages": 1,
-        "page": 0,
-        "size": 8,
-        "result": [
-            {
-                "id": "404040e64d8f7710014d8f771afb0000",
-                "name": "test",
-                "subBrands": [],
-                "brandTypeId":"404040e64d8f7710014d8f771afb0001",
-                "brandType": "test"
-            }
-        ]
-    },
-    "status": "OK"
-    }
