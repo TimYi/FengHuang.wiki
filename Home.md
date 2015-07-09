@@ -126,7 +126,6 @@ Welcome to the FengHuang wiki!
 * [动态查询接口说明](dynamicSearch)
 * [用户管理](adminUser)
 * [品牌管理【修改中，请勿使用】](adminBrand)
-* [品牌类型管理](adminBrandType)
 * [栏目管理](adminMenu)
 * [套餐管理](adminPackage)
 * [案例管理](adminCase)
