@@ -41,9 +41,9 @@
 
     id
     ordernum:排序序号
+    productId:所属产品id
     picFile:图片，input type=file
     description:描述
-    所属产品不能修改
 
  **返回示例**
 
