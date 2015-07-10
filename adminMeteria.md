@@ -47,4 +47,10 @@
     },
     "status": "OK"
     }
+
+ **排序接口**
+
+    url:http://101.200.229.135:8080/api/admin/meteria/order
+    method:POST
+    参数：ids：[id1,id2]形式的id列表
     
