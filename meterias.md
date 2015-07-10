@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://101.200.229.135:8080/api/meterias
+    http://101.200.229.135:8080/api/materials
     
  **请求方式**  
     
