@@ -56,6 +56,7 @@ Welcome to the FengHuang wiki!
 * [获取个人信息](getProfile)
 * [修改个人信息](editProfile)
 * [获取我的未读信息数量](myinfoCounts)
+* [上传头像接口](changeAvatar)
 
 ### 用户房屋信息接口
 
