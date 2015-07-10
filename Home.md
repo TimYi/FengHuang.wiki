@@ -21,6 +21,7 @@ Welcome to the FengHuang wiki!
 * [个人家装信息](model_myhouse)
 * [地区](model_area)
 * [装修材料管理](model_meteria)
+* [短信通知模板](model_shortMessages)
 
 # 接口说明
 
