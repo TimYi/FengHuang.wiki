@@ -62,7 +62,16 @@
                 "product": {
                     "id": "8aac48364e720e7e014e721286310001",
                     "name": "地面地砖",
-                    "logo": null
+                    "ordernum": 0,
+                    "brand": {
+                        "id": "8aac48364e720e7e014e720ea4dd0000",
+                        "name": "东鹏",
+                        "logo": {
+                            "id": "8aac48364e722cd7014e735866200000",
+                            "url": "http://101.200.229.135/media/77c2aa93c42c48aa80bf098dc2f9d01e.gif",
+                            "fileSize": 3674
+                        }
+                    }
                 }
             }
         ]
