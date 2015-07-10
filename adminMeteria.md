@@ -15,18 +15,34 @@
         id
         name
     }
+    description:描述
+    product:产品信息 {
+        id
+        name
+        ordernum
+        brand:品牌信息 {
+            id
+            name
+            logo {
+                id
+                url
+            }
+        }
+    }
 
  **添加参数**
 
     ordernum:排序序号
     productId:所属产品id
     picFile:图片，input type=file
+    description:描述
 
  **修改参数**
 
     id
     ordernum:排序序号
     picFile:图片，input type=file
+    description:描述
     所属产品不能修改
 
  **返回示例**
@@ -41,7 +57,13 @@
             {
                 "id": "8aac48364e720e7e014e7215fb170002",
                 "ordernum": 0,
-                "pic": null
+                "pic": null,
+                "description": null,
+                "product": {
+                    "id": "8aac48364e720e7e014e721286310001",
+                    "name": "地面地砖",
+                    "logo": null
+                }
             }
         ]
     },
