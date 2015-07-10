@@ -34,7 +34,7 @@
 
     {
     "result": {
-        "totalCount": 1,
+        "totalCount": 2,
         "totalPages": 1,
         "page": 1,
         "size": 8,
@@ -43,7 +43,11 @@
                 "id": "8aac48364e720e7e014e720ea4dd0000",
                 "name": "东鹏",
                 "ordernum": 0,
-                "logo": null,
+                "logo": {
+                    "id": "8aac48364e722cd7014e735866200000",
+                    "url": "http://101.200.229.135/media/77c2aa93c42c48aa80bf098dc2f9d01e.gif",
+                    "fileSize": 3674
+                },
                 "products": [
                     {
                         "id": "8aac48364e720e7e014e721286310001",
@@ -51,6 +55,17 @@
                         "ordernum": 0
                     }
                 ]
+            },
+            {
+                "id": "8aac48364e722cd7014e735d73b60002",
+                "name": "大自然",
+                "ordernum": 1,
+                "logo": {
+                    "id": "8aac48364e722cd7014e735d73b60001",
+                    "url": "http://101.200.229.135/media/579bea3e186a47a9a30d57944364bdde.gif",
+                    "fileSize": 4889
+                },
+                "products": []
             }
         ]
     },
