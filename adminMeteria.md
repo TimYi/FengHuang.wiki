@@ -1,6 +1,6 @@
  **请求URL**  
     
-    http://101.200.229.135:8080/api/admin/meteria
+    http://101.200.229.135:8080/api/admin/material
 
  **字段说明** 
  
@@ -81,7 +81,7 @@
 
  **排序接口**
 
-    url:http://101.200.229.135:8080/api/admin/meteria/order
+    url:http://101.200.229.135:8080/api/admin/material/order
     method:POST
     参数：ids：[id1,id2]形式的id列表
     
