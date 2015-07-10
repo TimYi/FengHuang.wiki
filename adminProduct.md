@@ -10,7 +10,7 @@
  **显示字段**  
 
     id:id
-    name:品牌名称
+    name:产品名称
     ordernum:排序序号
     meterials:素材 {
         id
@@ -25,7 +25,7 @@
  **添加操作参数**
 
     id:id
-    name：品牌名称
+    name：产品名称
     brandId:品牌id
 
  **修改操作参数**
