@@ -12,7 +12,7 @@
     id:id
     name:产品名称
     ordernum:排序序号
-    meterials:素材 {
+    materials:素材 {
         id
         ordernum
         pic:素材图片 {
@@ -55,7 +55,7 @@
                 "id": "8aac48364e720e7e014e721286310001",
                 "name": "地面地砖",
                 "ordernum": 0,
-                "meterias": [
+                "materials": [
                     {
                         "id": "8aac48364e720e7e014e7215fb170002",
                         "ordernum": 0,
