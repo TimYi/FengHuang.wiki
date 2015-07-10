@@ -20,6 +20,14 @@
             url
         }
     }
+    brand:品牌信息 {
+        id
+        name
+        logo {
+            id
+            url
+        }
+    }
         
 
  **添加操作参数**
@@ -51,9 +59,24 @@
                     {
                         "id": "8aac48364e720e7e014e7215fb170002",
                         "ordernum": 0,
-                        "pic": null
+                        "pic": null,
+                        "description": null,
+                        "product": {
+                            "id": "8aac48364e720e7e014e721286310001",
+                            "name": "地面地砖",
+                            "logo": null
+                        }
                     }
-                ]
+                ],
+                "brand": {
+                    "id": "8aac48364e720e7e014e720ea4dd0000",
+                    "name": "东鹏",
+                    "logo": {
+                        "id": "8aac48364e722cd7014e735866200000",
+                        "url": "http://101.200.229.135/media/77c2aa93c42c48aa80bf098dc2f9d01e.gif",
+                        "fileSize": 3674
+                    }
+                }
             }
         ]
     },
