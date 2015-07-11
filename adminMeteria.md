@@ -14,6 +14,7 @@
     type:类型，如家具等，在套餐内容页面显示
     packages:套餐 {
         id
+        name
         price:套餐价格，建议列表和显示时显示加+套餐
         description
     }
