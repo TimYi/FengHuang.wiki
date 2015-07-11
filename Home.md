@@ -132,6 +132,7 @@ Welcome to the FengHuang wiki!
 * [动态查询接口说明](dynamicSearch)
 * [用户管理](adminUser)
 * [栏目管理](adminMenu)
+* [地区管理](adminArea)
 * [套餐管理](adminPackage)
 * [案例管理](adminCase)
 * [文章管理](adminArtical)
