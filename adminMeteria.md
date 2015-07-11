@@ -11,6 +11,12 @@
 
     id:id
     ordernum:排序序号
+    type:类型，如家具等，在套餐内容页面显示
+    packages:套餐 {
+        id
+        price:套餐价格，建议列表和显示时显示加+套餐
+        description
+    }
     pic:图片 {
         id
         name
@@ -36,6 +42,8 @@
     productId:所属产品id
     picFile:图片，input type=file
     description:描述
+    type:类别
+    packageIds:套餐
 
  **修改参数**
 
@@ -84,4 +92,16 @@
     url:http://101.200.229.135:8080/api/admin/material/order
     method:POST
     参数：ids：[id1,id2]形式的id列表
+
+ **获取类别列表接口**
+
+    url:http://101.200.229.135:8080/api/admin/material/types
+    method:GET
+    返回：[{id:'xxx',name:'xxx'}]
+
+ **为类别排序接口（套餐展示需要）**
+
+    url:http://101.200.229.135:8080/api/admin/material/types/reorder
+    method:POST
+    参数：ids
     
