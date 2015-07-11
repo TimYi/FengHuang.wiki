@@ -97,7 +97,7 @@
 
     url:http://101.200.229.135:8080/api/admin/material/types
     method:GET
-    返回：[{id:'xxx',name:'xxx'}]
+    返回：[{id:'xxx',name:'xxx'，ordernum:'xxx'}]
 
  **为类别排序接口（套餐展示需要）**
 
