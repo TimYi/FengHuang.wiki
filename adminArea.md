@@ -67,6 +67,39 @@
     method:GET
     请求参数：level：路径参数，区域等级，枚举COUNTRY，PROV，CITY，AREA
     返回：该等级下所有区域
+    注：会返回所有级联的下级区域
+    示例：
+    {
+    "result": [
+        {
+            "name": "福建",
+            "level": "PROV",
+            "code": null,
+            "underAreas": [
+                {
+                    "name": "厦门",
+                    "level": "CITY",
+                    "code": "0592",
+                    "underAreas": []
+                }
+            ]
+        },
+        {
+            "name": "北京",
+            "level": "PROV",
+            "code": null,
+            "underAreas": [
+                {
+                    "name": "北京",
+                    "level": "CITY",
+                    "code": "010",
+                    "underAreas": []
+                }
+            ]
+        }
+    ],
+    "status": "OK"
+    }
 
  **按区域等级获取所有区域**
 
