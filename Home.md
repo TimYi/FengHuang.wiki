@@ -125,6 +125,7 @@ Welcome to the FengHuang wiki!
 ### 主材管理接口
 
 * [获取全部主材信息](meterias)
+* [获取套餐用材信息](packageMeterias)
 
 
 ## 后台管理接口
