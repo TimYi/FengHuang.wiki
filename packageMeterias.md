@@ -2,7 +2,7 @@
  **请求URL**  
      
     http://101.200.229.135:8080/api/product/package/{id}/materials
-    示例：http://localhost:8080/fenghuangzhujia-eshop-web/product/package/8aac48364e2a3809014e2b0e49b20003/materials
+    示例：http://101.200.229.135:8080/api/product/package/8aac48364e2a3809014e2b0e49b20003/materials
     
  **请求方式**  
     
