@@ -54,6 +54,8 @@
     picFile:图片，input type=file
     typeName:类别
     description:描述
+    typeName:类别
+    packageIds:套餐
 
  **返回示例**
 
