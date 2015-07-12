@@ -43,7 +43,7 @@
     productId:所属产品id
     picFile:图片，input type=file
     description:描述
-    type:类别
+    typeName:类别
     packageIds:套餐
 
  **修改参数**
@@ -52,6 +52,7 @@
     ordernum:排序序号
     productId:所属产品id
     picFile:图片，input type=file
+    typeName:类别
     description:描述
 
  **返回示例**
