@@ -17,7 +17,7 @@
     key-value对，
     key为type名称
     value为material数组
-
+    现在material主要用到pic
     
     
  **返回示例**  
