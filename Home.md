@@ -158,5 +158,3 @@ Welcome to the FengHuang wiki!
 * [数据初始化](serverInit)
 
 # 项目进度
-
-* [一期完工路线图](program_edition1_route)
