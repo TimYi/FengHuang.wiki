@@ -23,7 +23,7 @@
     type:类型，枚举值：URL，DROPDOWN
     title：标题
     url：链接（type为URL才有）
-    superNavagationId：上级菜单id
+    superNavigationId：上级菜单id
 
  **返回示例**
 
