@@ -126,10 +126,17 @@ Welcome to the FengHuang wiki!
 * [文章详情](artical)
 * [获取指定代码的文章](articalByCode)
 
+
+## 前端页面动态化相关接口
+
 ### 主材管理接口
 
 * [获取全部主材信息](meterias)
 * [获取套餐用材信息](packageMeterias)
+
+### 菜单和轮播
+
+* [菜单列表接口](navigations)
 
 
 ## 后台管理接口
