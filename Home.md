@@ -22,6 +22,7 @@ Welcome to the FengHuang wiki!
 * [地区](model_area)
 * [装修材料管理](model_meteria)
 * [短信通知模板](model_shortMessages)
+* [菜单管理](model_menu)
 * [轮播图片管理](model_carousel)
 
 # 接口说明
