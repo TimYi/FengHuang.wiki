@@ -35,45 +35,24 @@
         "size": 8,
         "result": [
             {
-                "id": "8aac48364e720e7e014e7215fb170002",
+                "id": "404040e64e860291014e860625c90000",
+                "type": "URL",
                 "ordernum": 0,
-                "pic": null,
-                "description": null,
-                "product": {
-                    "id": "8aac48364e720e7e014e721286310001",
-                    "name": "地面地砖",
-                    "ordernum": 0,
-                    "brand": {
-                        "id": "8aac48364e720e7e014e720ea4dd0000",
-                        "name": "东鹏",
-                        "logo": {
-                            "id": "8aac48364e722cd7014e735866200000",
-                            "url": "http://101.200.229.135/media/77c2aa93c42c48aa80bf098dc2f9d01e.gif",
-                            "fileSize": 3674
-                        }
+                "title": "首页",
+                "url": "http://www.ifhzj.com",
+                "subNavigations": [
+                    {
+                        "id": "404040e64e860291014e860ec1cd0003",
+                        "type": "URL",
+                        "ordernum": 0,
+                        "title": "下级菜单",
+                        "url": "http://www.ifhzj.com",
+                        "subNavigations": []
                     }
-                }
+                ]
             }
         ]
     },
     "status": "OK"
     }
-
- **排序接口**
-
-    url:http://101.200.229.135:8080/api/admin/material/order
-    method:POST
-    参数：ids：[id1,id2]形式的id列表
-
- **获取类别列表接口**
-
-    url:http://101.200.229.135:8080/api/admin/material/types
-    method:GET
-    返回：[{id:'xxx',name:'xxx'，ordernum:'xxx'}]
-
- **为类别排序接口（套餐展示需要）**
-
-    url:http://101.200.229.135:8080/api/admin/material/types/reorder
-    method:POST
-    参数：ids
     
