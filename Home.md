@@ -58,6 +58,8 @@ Welcome to the FengHuang wiki!
 * [修改个人信息](editProfile)
 * [获取我的未读信息数量](myinfoCounts)
 * [上传头像接口](changeAvatar)
+* [申请忘记密码](forgetPassword)
+* [找回忘记密码](changeForgotPassword)
 
 ### 用户房屋信息接口
 
