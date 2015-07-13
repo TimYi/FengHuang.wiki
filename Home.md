@@ -163,6 +163,7 @@ Welcome to the FengHuang wiki!
 * [品牌下产品管理](adminProduct)
 * [产品下主材料管理](adminMeteria)
 * [导航菜单管理【新增】](adminNavigation)
+* [轮播图片管理【新增】](adminCarousel)
 
 # 服务器配置
 
