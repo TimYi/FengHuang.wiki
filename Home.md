@@ -152,9 +152,10 @@ Welcome to the FengHuang wiki!
 * [直播](adminLive)
 * [每日直播详情](adminLiveDetail)
 * [订单管理](adminOrder)
-* [品牌管理【新增】](adminBrand)
-* [品牌下产品管理【新增】](adminProduct)
-* [产品下主材料管理【新增】](adminMeteria)
+* [品牌管理](adminBrand)
+* [品牌下产品管理](adminProduct)
+* [产品下主材料管理](adminMeteria)
+* [导航菜单管理【新增】](adminNavigation)
 
 # 服务器配置
 
