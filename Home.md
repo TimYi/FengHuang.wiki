@@ -138,7 +138,7 @@ Welcome to the FengHuang wiki!
 ### 菜单和轮播
 
 * [菜单列表接口](navigations)
-
+* [轮播列表接口](carousels)
 
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
