@@ -3,6 +3,7 @@
     后台接口都用统一的Controller模板，因此有统一的访问方式：
     1、有各自的basePath，比如admin/user,admin/role，以下路径都以basePath为起始路径。
     查询page接口：basePath?page=1&size=8                   method=GET
+    查询全部数据：basePath/all                             method=GET
     查询某个实体接口:basePath/{id}                         method=GET
     添加资源接口：basePath?param1=v1&param2=v2...          method=POST
     修改资源接口：basepath/{id}?param1=v1&param2=v2...     method=POST
