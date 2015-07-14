@@ -71,4 +71,15 @@
     method:GET
     参数:路径参数，pageId
     返回：改pageId下所有轮播
+
+ **排序接口**
+
+    url：http://101.200.229.135:8080/api/admin/carousel/order
+    method:POST
+    参数：id-ordernum键值对组成的map
+    请求参考：一下为通过测试的请求参数，请求方式为application/json
+    {
+        "404040e64e866c94014e866ca4110000": 1,
+        "404040e64e866c94014e866ca4980001": 0
+    }
     
