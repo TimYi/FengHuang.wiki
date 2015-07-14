@@ -24,6 +24,7 @@ Welcome to the FengHuang wiki!
 * [短信通知模板](model_shortMessages)
 * [菜单管理](model_menu)
 * [轮播图片管理](model_carousel)
+* [体验馆](model_experience)
 
 # 接口说明
 
