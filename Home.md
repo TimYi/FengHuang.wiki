@@ -171,3 +171,5 @@ Welcome to the FengHuang wiki!
 * [数据初始化](serverInit)
 
 # 项目进度
+
+* [针对最新改动的任务安排](schedule_newCommand)
