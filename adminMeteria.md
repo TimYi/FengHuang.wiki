@@ -108,4 +108,11 @@
     url:http://101.200.229.135:8080/api/admin/material/types/reorder
     method:POST
     参数：ids
+
+ **按照上级产品获取**
+
+    url:http://101.200.229.135:8080/api/admin/material/byproduct/{productId}
+    method:GET
+    参数：路径参数，productId
+    返回：pagedList
     
