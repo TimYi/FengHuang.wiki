@@ -83,7 +83,7 @@
     "status": "OK"
     }
 
- **按照上级产品获取**
+ **按照上级品牌获取**
 
     url:http://101.200.229.135:8080/api/admin/product/bybrand/brandId
     method:GET
