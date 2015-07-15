@@ -85,7 +85,7 @@
 
  **按照上级品牌获取**
 
-    url:http://101.200.229.135:8080/api/admin/product/bybrand/brandId
+    url:http://101.200.229.135:8080/api/admin/product/bybrand/{brandId}
     method:GET
     参数：路径参数，brandId
     返回：pagedList
