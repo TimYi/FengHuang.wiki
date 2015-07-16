@@ -25,6 +25,7 @@ Welcome to the FengHuang wiki!
 * [菜单管理](model_menu)
 * [轮播图片管理](model_carousel)
 * [体验馆](model_experience)
+* [模板引擎](model_template)
 
 # 接口说明
 
@@ -163,8 +164,9 @@ Welcome to the FengHuang wiki!
 * [品牌管理](adminBrand)
 * [品牌下产品管理](adminProduct)
 * [产品下主材料管理](adminMeteria)
-* [导航菜单管理【新增】](adminNavigation)
-* [轮播图片管理【新增】](adminCarousel)
+* [导航菜单管理](adminNavigation)
+* [轮播图片管理](adminCarousel)
+* [模板管理【新增】](adminTemplate)
 
 # 服务器配置
 
