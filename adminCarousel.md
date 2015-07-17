@@ -22,11 +22,20 @@
         id
         url
     }
-    title：左侧标题
-    content:左侧内容
-    buttonText:按钮文字
-    buttonUrl：按钮链接
-    rightArea：右侧富文本区域
+    fragment:模板配置 {
+        id:id
+        template:模板信息，详见模板管理的展示字段
+        values:已配置变量数组 [
+            {
+                id
+                name
+                type:TEXT,IMG
+                text:type=TEXT时展示此字段
+                pic:type=IMG时，展示图片信息{id,url}
+            }
+        ]
+        templateContent:模板注入变量后，生成的html
+    }
 
  **传参字段**
 
@@ -34,11 +43,35 @@
     pageId:页面id（导航菜单id）
     ordernum:排序字段
     picFile:图片，input type=file
-    title：左侧标题
-    content:左侧内容
-    buttonText:按钮文字
-    buttonUrl：按钮链接
-    rightArea：右侧富文本区域
+    fragmentInfo:模板配置信息 {
+        templateId:传参时，传fragmentInfo.templateId，模板id
+        values:变量数组，传参时，传fragmentInfo.values[i] {
+            id：fragmentInfo.values[i].id，如果是更新已有变量，需要传id，比如图片类型变量，
+            可能不需要传新的图片，更新时附带id即可。
+            name：fragmentInfo.values[i].name，对应模板中的变量名
+            type：fragmentInfo.values[i].type，变量类型
+            text：fragmentInfo.values[i].text，文本变量值
+            picFile：图片变量值
+        }
+    }
+    参数限制：fragmentInfo中的values，name必须和templateId对应模板的definitions中的name对应
+    type也必须和definitions中的type对应，后台会检查。
+
+ **后台管理如何动态展示**
+
+    获取模板之后，列出模板definitions中的所有字段。展现模式伪代码：
+    <label>definition.name</label>
+    if(definition.type=TEXT) {
+        <input type="text" name=definition.name>
+    } else {
+        <input type="file" name=definition.name>
+    }
+    <!-- 后附加描述信息 -->
+    <p>definition.description</p>
+    同时，获取fragment中的values，通过name的匹配，为能够匹配上名称的input赋予初始值
+    <input value="value.TEXT"/>
+    或者在旁边展示图片（判断type类型）
+    并且在input中加上<input value=value.id name=id>
 
  **返回示例**
 
