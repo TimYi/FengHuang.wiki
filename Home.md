@@ -82,6 +82,7 @@ Welcome to the FengHuang wiki!
 ### 订单接口
 * [我的订单列表](orders)
 * [我的订单详情](order)
+* [取消订单](orderCancel)
 
 ### 支付接口
 * [浦发支付参数计算接口](pufapay)
