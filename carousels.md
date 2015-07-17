@@ -26,57 +26,87 @@
         id
         url
     }
-    title：左侧标题
-    content:左侧内容
-    buttonText:按钮文字
-    buttonUrl：按钮链接
-    rightArea：右侧富文本区域    
+    fragment:模板配置 {
+        id:id
+        template:模板信息，详见模板管理的展示字段
+        values:已配置变量数组 [
+            {
+                id
+                name
+                type:TEXT,IMG
+                text:type=TEXT时展示此字段
+                pic:type=IMG时，展示图片信息{id,url}
+            }
+        ]
+        templateContent:模板注入变量后，生成的html
+    }    
     
  **返回示例**  
 
     {
     "result": [
         {
-            "id": "8aac48364e86c3f8014e884ea0090008",
+            "id": "404040e64e99db7e014e99db90e90004",
             "page": {
                 "id": "404040e64e866c94014e866ca4110000",
                 "type": "URL",
-                "ordernum": 1,
+                "ordernum": 0,
                 "title": "首页",
-                "url": "http://101.200.229.135"
+                "url": "/index.html"
             },
-            "ordernum": 2,
-            "pic": {
-                "id": "8aac48364e86c3f8014e884ea0080007",
-                "url": "localhost:8080/foundation/media/f60e457c67d0480893283bf40d3c9843.jpg",
-                "fileSize": 33955
-            },
-            "title": "2",
-            "content": "2",
-            "buttonText": "2",
-            "buttonUrl": "2",
-            "rightArea": "2222222"
-        },
-        {
-            "id": "8aac48364e86c3f8014e88220b850006",
-            "page": {
-                "id": "404040e64e866c94014e866ca4110000",
-                "type": "URL",
-                "ordernum": 1,
-                "title": "首页",
-                "url": "http://101.200.229.135"
-            },
-            "ordernum": 3,
-            "pic": {
-                "id": "8aac48364e86c3f8014e88220b850005",
-                "url": "localhost:8080/foundation/media/85f1122c431143bb989d635ad9282e13.gif",
-                "fileSize": 4889
-            },
-            "title": "1",
-            "content": "1",
-            "buttonText": "1",
-            "buttonUrl": "1",
-            "rightArea": "youceneirong"
+            "ordernum": 0,
+            "pic": null,
+            "fragment": {
+                "id": "404040e64e99dd20014e99dd32b70001",
+                "template": {
+                    "id": "404040e64e94e3ee014e94e4048a0000",
+                    "name": "test",
+                    "type": null,
+                    "pic": null,
+                    "definitions": [
+                        {
+                            "id": "404040e64e94f9ab014e94f9eb280000",
+                            "name": "test3",
+                            "type": "TEXT",
+                            "description": "测试数据"
+                        },
+                        {
+                            "id": "404040e64e94f9ab014e94f9eb280001",
+                            "name": "test4",
+                            "type": "IMG",
+                            "description": "测试图片数据"
+                        }
+                    ],
+                    "content": "
+    arguments{{ test3:TEXT :测试数据 }}
+    arguments{{ test4:IMG :测试图片数据 }}
+    "
+                },
+                "values": [
+                    {
+                        "id": "404040e64e99dd20014e99dd32b70002",
+                        "name": "test4",
+                        "type": "IMG",
+                        "text": null,
+                        "pic": {
+                            "id": "404040e64e99dd20014e99dd32a80000",
+                            "url": "http://101.200.229.135/media/20d0b9d9c52e48bf83894ddebdad446d.jpg",
+                            "fileSize": 63720
+                        }
+                    },
+                    {
+                        "id": "404040e64e99dd20014e99dd32c70003",
+                        "name": "test3",
+                        "type": "TEXT",
+                        "text": "testText",
+                        "pic": null
+                    }
+                ],
+                "templateContent": "
+    argumentstestText
+    argumentslocalhost:8080/fenghuangzhujia/media/20d0b9d9c52e48bf83894ddebdad446d.jpg
+    "
+            }
         }
     ],
     "status": "OK"
