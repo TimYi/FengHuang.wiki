@@ -115,4 +115,33 @@
         "404040e64e866c94014e866ca4110000": 1,
         "404040e64e866c94014e866ca4980001": 0
     }
+
+ **输入举例**
+
+    举个例子，比如一个模板的definitions是这样的：
+    name=text,type=TEXT,description=文本
+    name=img,type=IMG,description=图片
+    那你在添加的时候，是这样的：
+    <input type="hidden" name="fragmentInfo.values[0].name" value="text">
+    <input type="hidden" name="fragmentInfo.values[0].type" value="TEXT">
+    <input type="text" name="fragmentInfo.values[0].text">
+
+    <input type="hidden" name="fragmentInfo.values[1].name" value="img">
+    <input type="hidden" name="fragmentInfo.values[1].type" value="IMG">
+    <input type="file" name="fragmentInfo.values[1].picFile">
+
+    对于同一个模板，如果在修改的时候，对应的fragment，它的values是这样的：
+    id=1,name=text,type=TEXT,text="已录入文本",pic=null
+    id=2,name=img,type=IMG,text="null",pic={id,url}
+    那么你在更新的时候，input应该是这样的：
+    <input type="hidden" name="fragmentInfo.values[0].id" value="1">
+    <input type="hidden" name="fragmentInfo.values[0].name" value="text">
+    <input type="hidden" name="fragmentInfo.values[0].type" value="TEXT">
+    <input type="text" name="fragmentInfo.values[0].text" value="已录入文本">
+
+    <input type="hidden" name="fragmentInfo.values[1].id" value="2">
+    <input type="hidden" name="fragmentInfo.values[1].name" value="img">
+    <input type="hidden" name="fragmentInfo.values[1].type" value="IMG">
+    <input type="file" name="fragmentInfo.values[1].picFile">
+
     
