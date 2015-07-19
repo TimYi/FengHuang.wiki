@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://101.200.229.135:8080/api/user/changeForgotPassword
+    http://101.200.229.135:8080/api/changeForgotPassword
     
  **请求方式**  
     
