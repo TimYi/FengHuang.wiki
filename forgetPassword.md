@@ -11,8 +11,7 @@
 
     username:用户名
     telephone:手机号码
-    captcha:图形验证码id
-    validater:用户输入的图形验证码
+    validater:短信验证码
 
  **返回参数**  
 
