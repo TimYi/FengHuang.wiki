@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://101.200.229.135:8080/api/user/order/{id}/drawback
+    http://101.200.229.135:8080/api/order/{id}/drawback
     【注意】：订单增加了两个状态：DRAWBACKING 退款申请中，DRAWBACKED 已退款
     用户除了在WAITING和CANCEL状态下不能退款，在其它状态下都可以退款。
 
