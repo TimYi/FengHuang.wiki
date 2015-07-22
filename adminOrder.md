@@ -12,7 +12,7 @@
     id:id
     code:12位订单编号
     price:订单价格
-    status:订单状态 WAITING,PAYED,PROCESSING,COMPLETE,CANCEL;
+    status:订单状态 WAITING,PAYED,PROCESSING,COMPLETE,CANCEL,DRAWBACKING,DRAWBACKED;
     name:商品名称
     count:购买数量
     mobile:下单使用的手机号码
