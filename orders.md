@@ -12,6 +12,7 @@
     page:页码
     size:大小
     status：订单状态，UNCONFIRM 未确认，PROCESSING 进行中，CANCEL 已取消，COMPLETE 已完成
+    ，DRAWBACKING 申请退款中，DRAWBACKED 已退款
     
  **返回示例**  
 
