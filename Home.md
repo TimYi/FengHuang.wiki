@@ -88,6 +88,7 @@ Welcome to the FengHuang wiki!
 
 ### 支付接口
 * [浦发支付参数计算接口](pufapay)
+* [支付回调参数](payrevoke)
 
 ### 评论接口
 * [某个资源评论列表](comments)
