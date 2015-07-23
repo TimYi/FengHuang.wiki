@@ -1,44 +1,46 @@
  **请求URL**  
     
-    http://www.ifhzj.com/api/admin/decorateProcess
+    http://www.ifhzj.com/api/admin/drawback
 
  **字段说明** 
  
-    字段分为显示和保存两部分。
-    保存字段会有一些关联实体的id，显示字段会把一些关联实体的内容扁平化显示。
+    退款接口不是一组标准接口，只提供以下四组接口：
+    1、分页查询 2、详情查询 3、批准退款 4、拒绝退款
 
  **显示字段**  
 
     id:id
-    day:第几天
-    content:装修内容
+    order:订单内容
+    reason:退款原因
+    status:退款给状态，枚举值:WAITING，APPROVE，DISAPPROVE
+    authenticater:审核人
+    processDate:处理日期
+    reasonForDisapprove:不批准退款原因
 
- **传参字段**
+ **分页查询接口**
+   
+    url:http://www.ifhzj.com/api/admin/drawback
+    method:GET
+    参数:status 退款状态, page, size
+    返回:分页数据
 
-    id:id
-    day:第几天
-    content:装修内容
+ **详情查询**
 
- **返回示例**
+    url:http://www.ifhzj.com/api/admin/drawback/{id}
+    method:GET
+    参数:id 路径参数
+    返回:单个退款申请详情
 
-    {
-    "result": {
-        "totalCount": 2,
-        "totalPages": 1,
-        "page": 1,
-        "size": 8,
-        "result": [
-            {
-                "id": "404040e64eb90937014eb90ad45c0000",
-                "day": 1,
-                "content": "原有电路、上下水检测"
-            },
-            {
-                "id": "404040e64eb90937014eb90edac00001",
-                "day": 2,
-                "content": "放线定位"
-            }
-        ]
-    },
-    "status": "OK"
-    }
+ **批准退款**
+
+    url:http://www.ifhzj.com/api/admin/drawback/{id}/approve
+    method:POST
+    参数:id 路径参数，退款id
+    返回:退款成功的提示信息
+
+ **拒绝退款**
+
+    url:http://www.ifhzj.com/api/admin/drawback/{id}/disapprove
+    method:POST
+    参数:id 路径参数，退款id, reason 拒绝退款原因
+    返回:拒绝退款成功提示信息
