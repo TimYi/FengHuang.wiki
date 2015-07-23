@@ -144,6 +144,10 @@ Welcome to the FengHuang wiki!
 * [菜单列表接口](navigations)
 * [轮播列表接口](carousels)
 
+### 装修流程
+
+* [装修流程接口](decorateProcess)
+
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
 * [动态查询接口说明](dynamicSearch)
@@ -171,6 +175,7 @@ Welcome to the FengHuang wiki!
 * [轮播图片管理](adminCarousel)
 * [模板管理](adminTemplate)
 * [退款管理【新增】](adminDrawback)
+* [装修流程管理【新增】](adminDecorateProcess)
 
 # 服务器配置
 
