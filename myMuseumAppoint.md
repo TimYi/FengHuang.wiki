@@ -1,0 +1,83 @@
+ 
+ **请求URL**  
+     
+    http://www.ifhzj.com/api/user/museumAppoint/{id}
+    
+ **请求方式**  
+    
+    GET  
+
+ **请求参数**
+
+    token:用户凭据
+    id:路径参数，预约id
+
+ **返回参数**  
+
+    id:id
+    name:体验馆名称
+    city:城市{id,name,level,code}
+    pic:图片{id,url}
+    
+ **返回示例**  
+
+    {
+    "result": {
+        "id": "8aac49ea4ebf5c50014ebf5e87ee0000",
+        "code": "EA010150724MtPa",
+        "user": {
+            "id": "8aac49ea4e70816e014e708242ab0000",
+            "username": "ytm",
+            "verified": true,
+            "cnname": "熊小易",
+            "realName": "易天明",
+            "ename": "",
+            "sex": {
+                "id": "404040e64dd26ab5014dd26ac64e0014",
+                "name": "女",
+                "attr": null,
+                "attr2": null,
+                "type": "sex"
+            },
+            "mobile": "18612444099",
+            "intro": "",
+            "email": "",
+            "qqnum": null,
+            "qqid": null,
+            "weixinnum": null,
+            "weixinid": null,
+            "birthDay": null,
+            "bloodType": null,
+            "constellation": null,
+            "avatar": {
+                "id": "8aac49ea4e9b42d4014e9b4b6b800001",
+                "url": "http://IFHZJ.com/media/2f3d39b3030d4924b853b6f7dbd1bac3.png",
+                "fileSize": 47084
+            },
+            "trade": "",
+            "address": "",
+            "expVal": 0,
+            "integra": 0,
+            "regTime": "2015-07-09 09:51:01",
+            "regIp": "127.0.0.1",
+            "loginTime": "2015-07-24 17:19:54",
+            "loginip": "127.0.0.1",
+            "weiboid": null,
+            "infoComplete": true
+        },
+        "museum": {
+            "id": "8aac49ea4ebede21014ebede4f460000",
+            "name": "北京体验馆",
+            "city": {
+                "id": "404040e64e2a016a014e2a017a7e0004",
+                "name": "北京",
+                "level": "CITY",
+                "code": "010"
+            },
+            "pic": null
+        },
+        "realName": "易天明",
+        "mobile": "18612444099"
+    },
+    "status": "OK"
+    }
