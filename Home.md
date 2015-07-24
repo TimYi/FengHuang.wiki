@@ -146,9 +146,13 @@ Welcome to the FengHuang wiki!
 * [菜单列表接口](navigations)
 * [轮播列表接口](carousels)
 
-### 装修流程
+### 体验馆接口
 
-* [装修流程接口](decorateProcess)
+* [体验馆列表](museums)
+* [体验馆详情](museum)
+* [预约体验馆](appointMuseum)
+* [我的体验馆预约列表](myMuseumAppoints)
+* [我的体验馆预约详情](myMuseumAppoint)
 
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
