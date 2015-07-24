@@ -139,6 +139,7 @@ Welcome to the FengHuang wiki!
 
 * [获取全部主材信息](meterias)
 * [获取套餐用材信息](packageMeterias)
+* [获取套餐品牌信息](packageBrands)
 
 ### 菜单和轮播
 
