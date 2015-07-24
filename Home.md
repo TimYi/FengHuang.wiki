@@ -177,7 +177,7 @@ Welcome to the FengHuang wiki!
 * [轮播图片管理](adminCarousel)
 * [模板管理](adminTemplate)
 * [退款管理](adminDrawback)
-* [装修流程管理【新增】](adminDecorateProcess)
+* [体验馆管理【新增】](adminExperienceMuseum)
 
 # 服务器配置
 
