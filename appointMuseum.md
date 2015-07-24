@@ -18,9 +18,14 @@
  **返回参数**  
 
     id:id
-    name:体验馆名称
-    city:城市{id,name,level,code}
-    pic:图片{id,url}
+    code:编码
+    user:预约用户
+    museum:体验馆{id,name,city,pic}
+    realName:真实姓名
+    mobile:手机号码
+    status:预约状态:WAITING 等待客服确认，PROCESSING 处理中，FINISH 以到店，CANCEL 取消
+    message:留言，如果确定了到店时间，可以附加一条留言给用户
+    appointTime:预约时间，用户预约之后，由后台客服联系客户后录入
     
  **返回示例**  
 
