@@ -20,6 +20,7 @@
     mainPic:商品图片
     user:购买人信息{}
     payTime:支付时间
+    updateTime:更新时间
 
  **动态查询接口**
 
