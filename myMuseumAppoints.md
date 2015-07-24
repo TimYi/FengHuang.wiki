@@ -12,6 +12,7 @@
     token:用户凭据
     page:页号
     size:分页大小
+    status:预约状态:WAITING 等待客服确认，PROCESSING 处理中，FINISH 以到店，CANCEL 取消
 
  **返回参数**  
 
