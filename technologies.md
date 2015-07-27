@@ -1,7 +1,7 @@
  
  **请求URL**  
      
-    http://www.ifhzj.com/api/page/technologies
+    http://www.ifhzj.com/api/technologies
     
  **请求方式**  
     
