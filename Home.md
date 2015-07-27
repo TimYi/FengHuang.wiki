@@ -183,7 +183,7 @@ Welcome to the FengHuang wiki!
 * [退款管理](adminDrawback)
 * [体验馆管理【新增】](adminExperienceMuseum)
 * [体验馆预约管理【新增】](adminExperienceAppoint)
-* [装修工艺管理](adminDecorateTechnology)
+* [装修工艺管理【新增】](adminDecorateTechnology)
 
 # 服务器配置
 
