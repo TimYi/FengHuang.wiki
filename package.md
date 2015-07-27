@@ -26,6 +26,22 @@
     hasAppointed:用户是否预约
     couldAppoint:是否可以预约
     reasonForCantAppoint:不能预约原因
+    spaces:装修空间数组 [
+        id:id
+        name:空间名称
+        ordernum:序号
+        decoratePackageId:装修套餐id
+        picFile1:图1 input type=file
+        picFile2:图2 input type=file
+        picFile3:图3 input type=file
+        items:装修内容，为数组[
+            name:内容名称，传参时传items[i].name
+            ordernum:序号，传参时传items[i].ordernum
+            brand:品牌，传参时传items[i].brand
+            number:数量，传参时传items[i].number
+            description:装修详情，传参时传items[i].description
+        ]  
+    ]
     
     
  **返回示例**  
