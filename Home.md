@@ -193,7 +193,7 @@ Welcome to the FengHuang wiki!
 
 # 微信公众号
 
-* [目录](微信公众号目录)
+* [菜单](底部菜单)
 
 # 项目进度
 
