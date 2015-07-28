@@ -1,7 +1,10 @@
+ 
  **微信公众号菜单JSON**  
-{
-     "button":[
-     {
+     
+    
+    {
+        "button":[
+        {
            "name":"预约抢购",
            "sub_button":[
            {	
@@ -73,4 +76,4 @@
                     "key": "FHZJ_ZXKF"
             }]
        }]
- }
+    }
