@@ -191,6 +191,10 @@ Welcome to the FengHuang wiki!
 * [服务器配置记录](serverConfig)
 * [数据初始化](serverInit)
 
+# 微信公众号
+
+* [目录](微信公众号目录)
+
 # 项目进度
 
 * [针对最新改动的任务安排](schedule_newCommand)
