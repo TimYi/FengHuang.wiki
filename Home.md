@@ -153,6 +153,7 @@ Welcome to the FengHuang wiki!
 * [菜单列表接口](navigations)
 * [轮播列表接口](carousels)
 * [全部工艺流程](technologies)
+* [报名接口](signup)
 
 ## 后台管理接口
 * [后台管理接口基本说明](adminOverview)
