@@ -11,6 +11,8 @@
 
     name:姓名
     telephone:电话
+    name2:第二位报名人
+    telephone2:第二位报名人电话
     
  **返回示例**  
 
