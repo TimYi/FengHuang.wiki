@@ -13,6 +13,7 @@
     telephone:电话
     name2:第二位报名人
     telephone2:第二位报名人电话
+    relation:第二个报名人与第一个报名人的关系
     
  **返回示例**  
 
