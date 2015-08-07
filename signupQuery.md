@@ -16,6 +16,8 @@
     {
     "result": [
         {
+            "createTime": "2015-08-05 13:52:41",
+            "updateTime": "2015-08-05 13:52:41",
             "id": "8aac49ea4efc6756014efc6b35190001",
             "telephone": "18612444099",
             "name": "易天明",
