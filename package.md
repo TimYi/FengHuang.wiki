@@ -27,6 +27,15 @@
     hasAppointed:用户是否预约
     couldAppoint:是否可以预约
     reasonForCantAppoint:不能预约原因
+
+    lifeCycle:枚举，用来确定用户应该进行何种操作
+    APPOINT 用户没有预约，并且可以预约，就让用户去预约; 
+    WAITING 用户已经预约，套餐抢购尚未开始; SCRAMBLE 让用户抢购套餐; 
+    FINISHED 用户处于无法预约的状态，且套餐抢购已经结束; 
+    PAY 用户没有可用预约，且不能再次预约，且已经抢购一个套餐并且没有支付，让用户去支付 
+    COMPLETE 用户完成了预约抢购支付全部内容，并且没有可以用预约，也无法进行下一次预约
+    orderId:如果lifeCycle为pay，返回待支付订单id
+
     spaces:装修空间数组 [
         id:id
         name:空间名称
