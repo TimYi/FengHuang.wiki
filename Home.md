@@ -50,9 +50,10 @@ Welcome to the FengHuang wiki!
 
 ### 账户相关接口
 
-* [新用户注册【公用】](regist)
-* [用户登录【公用】](login)
-* [修改密码【公用】](changePassword)
+* [新用户注册](regist)
+* [用户登录](login)
+* [qq登录](qqAuth)
+* [修改密码](changePassword)
 
 ## 前端接口
 
