@@ -10,7 +10,7 @@
  **显示字段**  
 
     id:id
-    order:订单内容
+    order:订单内容，建议通过order.code,order.realName,order.mobile显示订单编号和退款人姓名手机号码
     reason:退款原因
     status:退款给状态，枚举值:WAITING，APPROVE，DISAPPROVE
     authenticater:审核人
