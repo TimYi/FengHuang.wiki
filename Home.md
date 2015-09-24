@@ -162,8 +162,10 @@ Welcome to the FengHuang wiki!
 * [报名查询](signupQuery)
 
 ## 后台管理接口
+
 * [后台管理接口基本说明](adminOverview)
 * [动态查询接口说明](dynamicSearch)
+* [管理员管理【新增】](adminSystemUser)
 * [用户管理【动态】](adminUser)
 * [栏目管理](adminMenu)
 * [地区管理](adminArea)
@@ -189,10 +191,10 @@ Welcome to the FengHuang wiki!
 * [轮播图片管理](adminCarousel)
 * [模板管理【动态】](adminTemplate)
 * [退款管理](adminDrawback)
-* [体验馆管理【动态】【新增】](adminExperienceMuseum)
-* [体验馆预约管理【新增】](adminExperienceAppoint)
-* [装修工艺管理【动态】【新增】](adminDecorateTechnology)
-* [报名统计【新增】](adminSignup)
+* [体验馆管理【动态】](adminExperienceMuseum)
+* [体验馆预约管理](adminExperienceAppoint)
+* [装修工艺管理【动态】](adminDecorateTechnology)
+* [报名统计](adminSignup)
 
 # 服务器配置
 
